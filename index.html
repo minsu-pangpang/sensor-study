@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자동화설비 산업기사 학습</title>
+<meta name="claude:search" content="자동화설비 산업기사 과목별 이론과 문제 풀이 학습 사이트. 과목을 골라 교재 이론을 읽고, 교재 예상문제·모의고사·기출 문제와 규칙으로 매번 새로 만들어지는 문제를 한 문제씩 또는 시험 형식으로 푼다. 채점과 해설, 관련 이론 보기, 오답노트가 있는 CBT 문제은행 형태이다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e4ecee);--mut:light-dark(#5a6268,#9aa8ad);
+  --teal:light-dark(#0b5d63,#5cc2c8);--tealbg:light-dark(#0b5d63,#0f3b3f);--onteal:#ffffff;
+  --panel:light-dark(#f1f6f6,#152024);--line:light-dark(#d5e0e1,#26363a);
+  --ok:light-dark(#0b7a4b,#4cd39a);--okbg:light-dark(#e6f5ee,#10291f);
+  --no:light-dark(#c92a2a,#ff7b7b);--nobg:light-dark(#fdecec,#2e1414);--hot:light-dark(#d9480f,#ff9a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+body.noscroll{overflow:hidden}
+a{color:var(--teal)}
+img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(28px,5vw,44px);font-weight:700}
+h2{font-size:22px}
+h3{font-size:19px}
+.band{padding-block:clamp(22px,4vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.narrow{max-width:760px}
+.hero,.top{background:var(--tealbg);color:var(--onteal)}
+.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.08}
+.lead{font-size:18px;max-width:40em;opacity:.92;margin:0}
+.top a,.top .crumb{color:var(--onteal)}
+.top.slim{padding-block:14px}
+.crumb{display:inline-block;background:none;border:0;padding:8px 0;font:inherit;font-size:15px;cursor:pointer;text-decoration:none;opacity:.9}
+.crumb2{color:var(--mut);margin:0 0 4px;font-size:14px}
+.subjects{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.subj a,.subj.off{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:18px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);height:100%}
+.subj a{border-color:var(--teal);border-width:2px}
+.subj a:hover,.subj a:focus-visible{background:var(--panel)}
+.subj .no{grid-row:span 2;font-size:28px;font-weight:700;color:var(--teal);line-height:1.1;min-width:1.3em}
+.subj .nm{font-size:19px;font-weight:700}
+.subj .st{font-size:14px;color:var(--mut)}
+.subj.off{opacity:.55}
+.subj.off .no{color:var(--mut)}
+.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px;margin-top:18px}
+.qk{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:var(--onteal);font:inherit;cursor:pointer;min-height:44px}
+.qk b{font-size:17px}.qk span{font-size:14px;opacity:.85}
+.qk.main{background:var(--onteal);color:#0b5d63;border-color:var(--onteal)}
+.qk:hover:not(:disabled),.qk:focus-visible{background:rgba(255,255,255,.2)}
+.qk.main:hover,.qk.main:focus-visible{background:#e6f3f3}
+.qk:disabled{opacity:.5;cursor:default}
+.units{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.unit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:10px}
+.unit h3{margin:0 0 8px}.unit h3 a{color:var(--ink);text-decoration:none}.unit h3 a:hover{color:var(--teal)}
+.meta{font-size:14px;color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){.unit{grid-template-columns:minmax(0,1fr)}}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:4px 0}
+.bar i{display:block;height:100%;background:var(--teal)}
+.top .bar{background:rgba(255,255,255,.25)}.top .bar i{background:var(--onteal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:2px solid var(--teal);background:var(--teal);color:var(--bg);font:inherit;font-weight:500;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--teal)}
+.btn.sm{min-height:40px;padding:6px 14px;font-size:15px}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:hover:not(:disabled){filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.goals{margin:8px 0 14px;padding-left:1.2em;opacity:.92}
+.secnav{display:flex;gap:6px;padding-bottom:4px}
+.secnav a{flex:none;padding:6px 12px;border:1px solid rgba(255,255,255,.4);border-radius:999px;font-size:14px;text-decoration:none;white-space:nowrap}
+.scroll{overflow-x:auto}
+.theory p{margin:.35em 0}
+.tsec{padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.tsec h3{font-size:22px;color:var(--teal);margin-top:8px}
+.tsec h4{font-size:17px;margin:1.1em 0 .3em}
+.n1{padding-left:1.4em;text-indent:-1.4em}
+.li{padding-left:1.1em;position:relative}.li::before{content:"·";position:absolute;left:.2em;font-weight:700}
+.note{color:var(--mut);font-size:15px}
+figure{margin:14px 0;text-align:center}
+figure img{background:#fff;border-radius:6px;padding:4px;max-height:460px;width:auto}
+figcaption{font-size:14px;color:var(--mut);margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--panel)}
+.endacts,.qact{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+.qbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.qt{font-weight:700;flex:1}
+.qs{font-size:15px;opacity:.9}
+.prob{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.prob header{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.prob header b{margin-right:4px}
+.tag{font-size:13px;padding:1px 8px;border-radius:999px;background:var(--panel);color:var(--mut)}
+.tag.hot{color:var(--hot)}.tag.gen{color:var(--teal)}
+.q{font-size:17px;font-weight:500;margin:0 0 10px}
+.box{border:1px solid var(--ink);padding:10px 12px;margin:0 0 12px;white-space:pre-line}
+.pfig img{max-height:320px}
+.choices{display:grid;gap:8px}
+.ch{display:block;width:100%;text-align:left;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+button.ch:hover:not(:disabled){border-color:var(--teal)}
+.ch.sel{border:2px solid var(--teal);background:var(--panel)}
+.oxrow{display:flex;gap:12px}.ox{width:auto;flex:1;text-align:center;font-size:24px;font-weight:700}
+.done .ch.ans{border:2px solid var(--ok);background:var(--okbg)}
+.done .ch.sel:not(.ans){border:2px solid var(--no);background:var(--nobg)}
+.match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px}
+@media(max-width:560px){.match{grid-template-columns:minmax(0,1fr)}}
+.mleft,.mright{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mleft li{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.mright li{padding:8px 10px;background:var(--panel);border-radius:8px}
+select,input.sa{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--bg);color:var(--ink)}
+select.bad{border:2px solid var(--no)}
+input.sa{width:100%}
+.fb{margin-top:12px;padding:12px 14px;border-radius:8px;background:var(--panel)}
+.fb p{margin:.3em 0}
+.lbl{display:inline-block;font-size:13px;font-weight:700;color:var(--mut);margin-right:6px}
+.okv{color:var(--ok);font-size:18px}.nov{color:var(--no);font-size:18px}.selfv{color:var(--hot);font-size:18px}
+.right{border-color:var(--ok)}.wrongp{border-color:var(--no)}
+.self{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.link{background:none;border:0;padding:6px 0;font:inherit;color:var(--teal);text-decoration:underline;cursor:pointer;text-align:left}
+.big{font-size:20px}.big b{font-size:44px;color:var(--teal)}
+.top .big b{color:var(--onteal)}
+.score{border:2px solid var(--teal);border-radius:10px;padding:18px}
+.units-res{display:grid;gap:6px;margin:10px 0}
+.ur{display:grid;grid-template-columns:6em minmax(0,1fr) 3.5em;align-items:center;gap:10px;font-size:15px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;justify-content:flex-end;z-index:10}
+.drawer[hidden]{display:none}
+.sheet{background:var(--bg);width:min(680px,100%);height:100%;overflow:auto;padding:16px max(4vw,16px) 40px}
+.sheet .tsec{border:0}
+.sheet header{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-16px;background:var(--bg);padding:8px 0}
+footer{color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main id="app"><section class="band hero"><div class="wrap"><h1>자동화설비 산업기사<br>이론과 문제 풀이</h1><p class="lead">불러오는 중…</p></div></section></main>
+<div class="drawer" id="drawer" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="관련 이론"><header><b>관련 이론</b><button type="button" class="btn sm ghost" id="drawerClose">닫기</button></header><div id="drawerBody"></div></div></div>
+<footer class="band"><div class="wrap">교재 내용 기준 학습 자료입니다. 풀이 기록과 오답노트는 이 기기의 브라우저에만 저장됩니다.</div></footer>
+<script src="data/subjects.js"></script>
+<script src="data/sensor.js"></script>
+<script src="data/sensor_gen.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
