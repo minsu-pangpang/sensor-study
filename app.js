@@ -261,7 +261,8 @@ const matchAns = (p) => { const o = {}; String(p.ans).replace(/([①②③④])-
 
 // ====================================================================== rendering : problems
 const TYPE = { OX: 'OX', MATCH: '선잇기', MC: '4지택일', SA: '단답형' };
-const figHTML = (p) => (p.fig ? `<figure class="pfig"><img src="img/${esc(p.fig)}.webp" alt="문제 그림" loading="lazy">${p.figNote ? `<figcaption>※ ${tx(p.figNote)}</figcaption>` : ''}</figure>` : '');
+const imgHTML = (name, alt) => `<img class="zoomable" src="img/${esc(name)}.svg" alt="${esc(alt)}" title="눌러서 크게 보기" role="button" tabindex="0" loading="lazy">`;
+const figHTML = (p) => (p.fig ? `<figure class="pfig">${imgHTML(p.fig, '문제 그림')}${p.figNote ? `<figcaption>※ ${tx(p.figNote)}</figcaption>` : ''}</figure>` : '');
 const problemHTML = (p, n, idp) => {
   const tags = [`<span class="tag">${TYPE[p.type]}</span>`, p.unit ? `<span class="tag">학습 ${esc(p.unit)}</span>` : '',
     p.src ? `<span class="tag hot">${esc(p.src)} 기출</span>` : '', p.gen ? '<span class="tag gen">자동 출제</span>' : ''].join('');
@@ -326,7 +327,7 @@ const theorySecHTML = (sid, u, s, si, gensAt) => {
     if (ln.startsWith('@fig ')) {
       const [name, cap] = ln.slice(5).split('|');
       const key = `${sid}:${name}`;
-      out.push(`<figure><img src="img/${esc(name)}.webp" alt="${esc(cap)}" loading="lazy"><figcaption>[그림 ${esc(figNo[key] || '')}] ${tx(cap)}</figcaption></figure>`);
+      out.push(`<figure>${imgHTML(name, cap)}<figcaption>[그림 ${esc(figNo[key] || '')}] ${tx(cap)}</figcaption></figure>`);
     } else if (ln.startsWith('@tbl')) {
       const rows = [];
       while (i + 1 < lines.length && lines[i + 1].startsWith('|')) rows.push(lines[++i].slice(1).split('|'));
@@ -583,7 +584,22 @@ document.addEventListener('click', (e) => {
 });
 $('#drawerClose').addEventListener('click', closeDrawer);
 $('#drawer').addEventListener('click', (e) => { if (e.target.id === 'drawer') closeDrawer(); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#drawer').hidden) closeDrawer(); });
+// 그림 크게 보기 : 화면에 맞추되 글자가 읽히도록 최소 너비를 두고, 넘치면 밀어서 봄
+const zoom = $('#zoom');
+const openZoom = (img) => {
+  const r = img.naturalWidth / img.naturalHeight || 1.5, vw = innerWidth - 24, vh = innerHeight - 84;
+  const w = Math.max(Math.min(vw, vh * r), Math.min(900, img.naturalWidth));
+  const big = $('#zoomImg');
+  big.src = img.src; big.alt = img.alt; big.style.width = `${Math.round(w)}px`;
+  $('#zoomHint').hidden = w <= vw;
+  zoom.showModal(); zoom.scrollTo(0, 0);
+};
+document.addEventListener('click', (e) => { if (e.target.matches('img.zoomable')) openZoom(e.target); });
+zoom.addEventListener('click', () => zoom.close());
+document.addEventListener('keydown', (e) => {
+  if (e.target.matches?.('img.zoomable') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openZoom(e.target); }
+  else if (e.key === 'Escape' && !zoom.open && !$('#drawer').hidden) closeDrawer();
+});
 window.addEventListener('hashchange', route);
 window.addEventListener('popstate', route);
 (window.SUBJECTS || []).forEach((s) => { if ((window.SUBJECT_DATA || {})[s.id]) numberFigs(s.id, model(s.id)); });

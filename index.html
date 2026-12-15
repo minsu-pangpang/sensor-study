@@ -78,7 +78,14 @@ h3{font-size:19px}
 .li{padding-left:1.1em;position:relative}.li::before{content:"·";position:absolute;left:.2em;font-weight:700}
 .note{color:var(--mut);font-size:15px}
 figure{margin:14px 0;text-align:center}
-figure img{background:#fff;border-radius:6px;padding:4px;max-height:460px;width:auto}
+figure img{background:#fff;border-radius:6px;padding:4px;max-height:560px;width:auto}
+img.zoomable{cursor:zoom-in}img.zoomable:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.zoom{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;color:#14161a;overflow:auto;cursor:zoom-out}
+.zoom::backdrop{background:#fff}
+.zoombar{position:sticky;top:0;left:0;width:100%;display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:8px 12px;z-index:1}
+.zoombar span{flex:1;font-size:14px;color:#5a6268}
+.zoombar button{font:inherit;font-size:15px;min-height:44px;padding:6px 18px;border:1px solid #0b5d63;border-radius:8px;background:#fff;color:#0b5d63;cursor:pointer}
+.zoom img{display:block;max-width:none;height:auto;margin:0 auto;padding:0 0 12px}
 figcaption{font-size:14px;color:var(--mut);margin-top:4px}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
@@ -95,7 +102,7 @@ th{background:var(--panel)}
 .tag.hot{color:var(--hot)}.tag.gen{color:var(--teal)}
 .q{font-size:17px;font-weight:500;margin:0 0 10px}
 .box{border:1px solid var(--ink);padding:10px 12px;margin:0 0 12px;white-space:pre-line}
-.pfig img{max-height:320px}
+.pfig img{max-height:380px}
 .choices{display:grid;gap:8px}
 .ch{display:block;width:100%;text-align:left;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
 button.ch:hover:not(:disabled){border-color:var(--teal)}
@@ -137,6 +144,7 @@ footer{color:var(--mut);font-size:14px}
 <body>
 <main id="app"><section class="band hero"><div class="wrap"><h1>자동화설비 산업기사<br>이론과 문제 풀이</h1><p class="lead">불러오는 중…</p></div></section></main>
 <div class="drawer" id="drawer" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="관련 이론"><header><b>관련 이론</b><button type="button" class="btn sm ghost" id="drawerClose">닫기</button></header><div id="drawerBody"></div></div></div>
+<dialog class="zoom" id="zoom" aria-label="그림 크게 보기"><div class="zoombar"><span id="zoomHint" hidden>좌우로 밀어서 볼 수 있습니다.</span><button type="button">닫기</button></div><img id="zoomImg" alt=""></dialog>
 <footer class="band"><div class="wrap">교재 내용 기준 학습 자료입니다. 풀이 기록과 오답노트는 이 기기의 브라우저에만 저장됩니다.</div></footer>
 <script src="data/subjects.js"></script>
 <script src="data/sensor.js"></script>
