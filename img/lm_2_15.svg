@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" width="480" height="390" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="480" height="390" fill="#fff"/><polyline points="33,104 310,104" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="310,20 310,160" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="310,20 350,20" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="396" y="28.4" font-size="24" fill="#c62828" text-anchor="middle" font-weight="700">+ DC</text>
+<path d="M310 160 q26 13 0 27 q26 13 0 27 q26 13 0 27 q26 13 0 27 q26 13 0 27" fill="none" stroke="#0b5d63" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="338,160 338,295" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="347,160 347,295" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="378" y="237.8" font-size="28" fill="#1f2a30" text-anchor="middle" font-weight="700">L</text>
+<polyline points="310,295 310,350 33,350" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="160,104 160,350" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="144,244 176,244 160,216.8" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="144,215.2 176,215.2" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="160" cy="104" r="5" fill="#1f2a30"/>
+<circle cx="160" cy="350" r="5" fill="#1f2a30"/>
+<circle cx="310" cy="104" r="5" fill="#1f2a30"/>
+<circle cx="33" cy="104" r="10" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="33" cy="350" r="10" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="96" y="235" font-size="20" fill="#69757b" text-anchor="middle">다이오드</text></svg>

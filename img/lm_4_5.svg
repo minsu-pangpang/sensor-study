@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="900" height="510" fill="#fff"/><polyline points="20,50 440,50" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="20,440 440,440" fill="none" stroke="#1565c0" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="84" y="34.4" font-size="24" fill="#c62828" text-anchor="middle" font-weight="700">+24V DC</text>
+<text x="50" y="474.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">0V</text>
+<circle cx="260" cy="50" r="7" fill="#1f2a30"/>
+<polyline points="260,50 260,134" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="260,252 226,160" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="260,252 260,270" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="260,290 260,340 290,340" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="290,366 260,366 260,440" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="260" cy="440" r="7" fill="#1f2a30"/>
+<circle cx="260" cy="142" r="9" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="260" cy="280" r="9" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="224" y="104" font-size="23" fill="#8a4b16" text-anchor="middle" font-weight="700">BN</text>
+<text x="224" y="320.1" font-size="23" fill="#1565c0" text-anchor="middle" font-weight="700">BU</text>
+<text x="292" y="151.4" font-size="27" fill="#c62828" text-anchor="middle" font-weight="700">A</text>
+<text x="292" y="289.4" font-size="27" fill="#1f2a30" text-anchor="middle" font-weight="700">B</text>
+<path d="M318 320 A34 33 0 0 0 318 386 Z" fill="#fdf0e3" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="290,340 288,340" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="146" cy="206" r="24" fill="#f4c9a0" stroke="#1f2a30" stroke-width="3"/>
+<circle cx="146" cy="206" r="10" fill="#fff" stroke="#1f2a30" stroke-width="3"/>
+<polyline points="172,206 240,206" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-dasharray="8 6" stroke-linejoin="round"/>
+<text x="100" y="252.2" font-size="20" fill="#69757b" text-anchor="middle">리미트</text><text x="100" y="277.8" font-size="20" fill="#69757b" text-anchor="middle">스위치</text>
+<text x="362" y="360" font-size="20" fill="#69757b" text-anchor="middle">부저</text>
+<path d="M574 14 Q660 -2 746 14 Q762 22 760 60 L750 200 L758 400 Q758 424 730 430 Q660 442 590 430 Q562 424 562 400 L570 200 L560 60 Q558 22 574 14 Z" fill="#f6b73c" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="582" y="30" width="156" height="384" rx="14" fill="#4a555b" stroke="#1f2a30" stroke-width="3"/>
+<rect x="594" y="46" width="132" height="74" rx="4" fill="#dbe8d5" stroke="#1f2a30" stroke-width="2.5"/>
+<text x="702" y="94.5" font-size="30" fill="#1f2a30" text-anchor="middle" font-weight="700">Ω</text>
+<rect x="596" y="136" width="26" height="14" rx="3" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<rect x="630" y="136" width="26" height="14" rx="3" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<rect x="664" y="136" width="26" height="14" rx="3" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<rect x="698" y="136" width="26" height="14" rx="3" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="654" cy="236" r="60" fill="#2b3337" stroke="#a9b2b6" stroke-width="3"/>
+<polyline points="718,236 724,236" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="713.1,260.5 718.7,262.8" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="699.3,281.3 703.5,285.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="678.5,295.1 680.8,300.7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="654,300 654,306" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="629.5,295.1 627.2,300.7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="608.7,281.3 604.5,285.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="594.9,260.5 589.3,262.8" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="590,236 584,236" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="594.9,211.5 589.3,209.2" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="608.7,190.7 604.5,186.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="629.5,176.9 627.2,171.3" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="654,172 654,166" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="678.5,176.9 680.8,171.3" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="699.3,190.7 703.5,186.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="713.1,211.5 718.7,209.2" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="614,250 698,222" fill="none" stroke="#a9b2b6" stroke-width="15" stroke-linejoin="round"/>
+<circle cx="700" cy="221" r="6" fill="#c62828"/>
+<polygon points="702,220 792,168 800,190" fill="#fff" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="828" cy="168" r="36" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<polygon points="786,176 798,169 804,187 798,190" fill="#fff" stroke-linejoin="round"/>
+<text x="828" y="180.6" font-size="36" fill="#c62828" text-anchor="middle" font-weight="700">Ω</text>
+<circle cx="624" cy="372" r="15" fill="#111" stroke="#fff" stroke-width="3"/>
+<path d="M624 372 V438 Q624 452 602.0 452 Q580 452 580 462" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+<polygon points="566,460 594,460 580,482" fill="#111" stroke-linejoin="round"/>
+<text x="580" y="507.1" font-size="26" fill="#111" text-anchor="middle" font-weight="700">B</text>
+<circle cx="696" cy="372" r="15" fill="#c62828" stroke="#fff" stroke-width="3"/>
+<path d="M696 372 V438 Q696 452 718.0 452 Q740 452 740 462" fill="none" stroke="#c62828" stroke-width="8" stroke-linejoin="round"/>
+<polygon points="726,460 754,460 740,482" fill="#c62828" stroke-linejoin="round"/>
+<text x="740" y="507.1" font-size="26" fill="#c62828" text-anchor="middle" font-weight="700">A</text>
+<text x="624" y="349.9" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">COM</text>
+<text x="696" y="349.9" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">VΩ</text></svg>

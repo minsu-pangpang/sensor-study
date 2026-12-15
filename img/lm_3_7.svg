@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" height="290" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="860" height="290" fill="#fff"/><path d="M176 98 Q194 108 216 106 H604 Q626 108 644 98 C700 94 700 186 644 182 Q626 172 604 174 H216 Q194 172 176 182 C120 186 120 94 176 98 Z" fill="#a5d48a" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180 114 H640 Q676 140 640 166 H180 Q144 140 180 114 Z" fill="#e6f3fb" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="80" y="132" width="372" height="8" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="1.8"/>
+<rect x="440" y="122" width="310" height="8" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="1.8"/>
+<rect x="440" y="128" width="14" height="8" rx="0" fill="#1f2a30" stroke="#1f2a30" stroke-width="2"/>
+<rect x="430" y="154" width="320" height="8" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="1.8"/>
+<text x="230" y="32" font-size="23" fill="#3f8f2a" text-anchor="middle" font-weight="700">유리튜브</text>
+<polyline points="238,42 258.5,95" fill="none" stroke="#3f8f2a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="262,104 262.1,90.2 252.6,93.9" fill="#3f8f2a"/>
+<text x="500" y="32" font-size="23" fill="#1565c0" text-anchor="middle" font-weight="700">불활성 가스</text>
+<polyline points="530,42 556.4,109" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="560,118 560.1,104.2 550.5,107.9" fill="#1565c0"/>
+<text x="766" y="48" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">NC 리드핀</text>
+<polyline points="744,58 737.3,108.4" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="736,118 742.8,105.9 732.6,104.6" fill="#1f2a30"/>
+<text x="766" y="246.1" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">NO 리드핀</text>
+<polyline points="746,220 737.8,175.5" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="736,166 733.3,179.6 743.4,177.7" fill="#1f2a30"/>
+<text x="100" y="246.1" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">COM 리드핀</text>
+<polyline points="96,220 104.7,155.6" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="106,146 99.2,158 109.4,159.4" fill="#1f2a30"/>
+<text x="370" y="270.1" font-size="23" fill="#c62828" text-anchor="middle" font-weight="700">접점</text>
+<polyline points="382,244 429.4,156.5" fill="none" stroke="#c62828" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="434,148 423.4,156.9 432.4,161.7" fill="#c62828"/></svg>

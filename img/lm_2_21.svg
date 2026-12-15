@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 450" width="1240" height="450" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1240" height="450" fill="#fff"/><polyline points="330,14 330,424" fill="none" stroke="#69757b" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(6 256) scale(0.9)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="166.2,251 200.2,214 262,214 262,40 330,40" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="166.2,256 330,256" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="166.2,261 200.2,298 262,298 262,336 330,336" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="330,40 400,40" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="330,76 400,76" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="366" cy="76" r="5" fill="#1f2a30"/>
+<polyline points="366,76 366,94" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="351,94 381,94" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="353,94 347,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="362,94 356,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="371,94 365,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="380,94 374,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="400" y="20" width="64" height="38" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<rect x="400" y="58" width="64" height="38" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="432" y="46.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="700">24V</text>
+<text x="432" y="83.3" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="700">0V</text>
+<rect x="464" y="20" width="108" height="76" rx="0" fill="#e6f2f2" stroke="#1f2a30" stroke-width="2"/>
+<text x="518" y="52.8" font-size="18" fill="#1f2a30" text-anchor="middle" font-weight="700">PLC DC</text><text x="518" y="75.8" font-size="18" fill="#1f2a30" text-anchor="middle" font-weight="700">전원회로</text>
+<circle cx="330" cy="40" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="330" cy="76" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="330" cy="256" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="330" cy="336" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="222" y="204.7" font-size="19" fill="#8a4b16" text-anchor="middle" font-weight="700">갈색</text>
+<text x="238" y="246.7" font-size="19" fill="#1f2a30" text-anchor="middle" font-weight="700">흑색</text>
+<text x="222" y="322.6" font-size="19" fill="#1565c0" text-anchor="middle" font-weight="700">청색</text>
+<text x="318" y="245.3" font-size="18" fill="#1f2a30" text-anchor="end" font-weight="700">IN</text>
+<text x="320" y="362.3" font-size="18" fill="#1f2a30" text-anchor="end" font-weight="700">COM</text>
+<text x="84" y="337.4" font-size="21" fill="#0b5d63" text-anchor="middle" font-weight="700">NPN 출력형</text>
+<polyline points="337,256 430,256" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="430" cy="256" r="5" fill="#1f2a30"/>
+<polyline points="430,256 430,232" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="430,232 430,232 437,227.7 423,219 437,210.3 423,201.7 437,193 423,184.3 430,180 430,180" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="430,180 430,122" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="430" cy="148" r="5" fill="#1f2a30"/>
+<polyline points="416,122 444,122" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="430" y="114.6" font-size="16" fill="#c62828" text-anchor="middle">+24V</text>
+<polyline points="430,148 482,148 482,160" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="462" y="166" width="84" height="36" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="1.8"/>
+<polyline points="482,158 482,210" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="473,175 491,175 482,190.3" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="473,191.2 491,191.2" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="496,178 505.1,178" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="510,178 503.5,175.4 503.5,180.6" fill="#1f2a30"/>
+<polyline points="496,187 505.1,187" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="510,187 503.5,184.4 503.5,189.6" fill="#1f2a30"/>
+<polyline points="520,172 520,196" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="520,179 534,170 534,158" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="520,189 529.4,195.7" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="534,199 529.7,192.3 526.2,197.1" fill="#1f2a30"/>
+<polyline points="534,199 534,210" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="482,210 482,210 476,213.8 488,221.4 476,229 488,236.6 476,244.2 482,248 482,248" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="482,248 482,256 430,256" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="534,158 534,158 540,154.2 528,146.8 540,139.2 528,131.8 534,128 534,128" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="534,128 534,122" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="520,122 548,122" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="534" y="114.6" font-size="16" fill="#c62828" text-anchor="middle">+24V</text>
+<polyline points="534,210 534,226 578,226" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="337,336 380,336 380,358" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="365,358 395,358" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="367,358 361,367" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="376,358 370,367" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385,358 379,367" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="394,358 388,367" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="342" y="425.4" font-size="21" fill="#0b5d63" text-anchor="start" font-weight="700">PLC NPN형 입력모듈</text>
+<polyline points="960,14 960,424" fill="none" stroke="#69757b" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(636 256) scale(0.9)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="796.2,251 830.2,214 892,214 892,76 960,76" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="796.2,256 960,256" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="796.2,261 830.2,298 892,298 892,336 960,336" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="960,40 1030,40" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="960,76 1030,76" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="996" cy="76" r="5" fill="#1f2a30"/>
+<polyline points="996,76 996,94" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="981,94 1011,94" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="983,94 977,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="992,94 986,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1001,94 995,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1010,94 1004,103" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1030" y="20" width="64" height="38" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<rect x="1030" y="58" width="64" height="38" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="1062" y="46.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="700">24V</text>
+<text x="1062" y="83.3" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="700">0V</text>
+<rect x="1094" y="20" width="108" height="76" rx="0" fill="#e6f2f2" stroke="#1f2a30" stroke-width="2"/>
+<text x="1148" y="52.8" font-size="18" fill="#1f2a30" text-anchor="middle" font-weight="700">PLC DC</text><text x="1148" y="75.8" font-size="18" fill="#1f2a30" text-anchor="middle" font-weight="700">전원회로</text>
+<circle cx="960" cy="40" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="960" cy="76" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="960" cy="256" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="960" cy="336" r="7" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="852" y="204.7" font-size="19" fill="#1565c0" text-anchor="middle" font-weight="700">청색</text>
+<text x="868" y="246.7" font-size="19" fill="#1f2a30" text-anchor="middle" font-weight="700">흑색</text>
+<text x="852" y="322.6" font-size="19" fill="#8a4b16" text-anchor="middle" font-weight="700">갈색</text>
+<text x="948" y="245.3" font-size="18" fill="#1f2a30" text-anchor="end" font-weight="700">IN</text>
+<text x="950" y="362.3" font-size="18" fill="#1f2a30" text-anchor="end" font-weight="700">COM</text>
+<text x="714" y="337.4" font-size="21" fill="#0b5d63" text-anchor="middle" font-weight="700">PNP 출력형</text>
+<polyline points="967,256 1060,256" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1060" cy="256" r="5" fill="#1f2a30"/>
+<polyline points="1060,256 1060,280" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1060,280 1060,280 1053,284.3 1067,293 1053,301.7 1067,310.3 1053,319 1067,327.7 1060,332 1060,332" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1060,332 1060,390" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1060" cy="364" r="5" fill="#1f2a30"/>
+<polyline points="1045,390 1075,390" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="1047,390 1041,399" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1056,390 1050,399" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1065,390 1059,399" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1074,390 1068,399" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="1060,256 1112,256 1112,264" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1092" y="270" width="84" height="36" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="1.8"/>
+<polyline points="1112,262 1112,314" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1103,279 1121,279 1112,294.3" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1103,295.2 1121,295.2" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1126,282 1135.1,282" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1140,282 1133.5,279.4 1133.5,284.6" fill="#1f2a30"/>
+<polyline points="1126,291 1135.1,291" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1140,291 1133.5,288.4 1133.5,293.6" fill="#1f2a30"/>
+<polyline points="1150,276 1150,300" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1150,283 1164,274 1164,262" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1150,293 1159.4,299.7" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1164,303 1159.7,296.3 1156.2,301.1" fill="#1f2a30"/>
+<polyline points="1164,303 1164,314" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1112,314 1112,314 1106,318 1118,326 1106,334 1118,342 1106,350 1112,354 1112,354" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1112,354 1112,364 1060,364" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1164,262 1164,262 1170,258.2 1158,250.8 1170,243.2 1158,235.8 1164,232 1164,232" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1164,232 1164,222" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1150,222 1178,222" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1164" y="214.6" font-size="16" fill="#c62828" text-anchor="middle">+24V</text>
+<polyline points="1164,314 1164,330 1208,330" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="967,336 1006,336 1006,316" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="992,316 1020,316" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1006" y="308.6" font-size="16" fill="#c62828" text-anchor="middle">+24V</text>
+<text x="972" y="425.4" font-size="21" fill="#0b5d63" text-anchor="start" font-weight="700">PLC PNP형 입력모듈</text></svg>

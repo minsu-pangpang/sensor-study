@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="900" height="650" fill="#fff"/><g transform="translate(0 26)">
+<polyline points="20,470 880,400" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="170,110 240,70 540,70 470,110" fill="#e4eaed" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="470,110 540,70 540,190 470,230" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="230,300 300,270 300,500 230,540" fill="#69757b" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="300,230 470,230 540,190 540,190 470,230" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110,540 110,190 170,110 470,110 470,230 300,230 262,238 236,264 230,300 230,540" fill="#b9c5ca" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<path d="M366 6 V78 A34 15.3 0 0 0 434 78 V6 Z" fill="#9fc3de" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="400" cy="6" rx="34" ry="15.3" fill="#eef1f2" stroke="#1f2a30" stroke-width="2.2"/>
+<ellipse cx="400" cy="88" rx="58" ry="18" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.5"/>
+<rect x="350" y="2" width="8" height="88" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="1.8"/>
+<rect x="442" y="2" width="8" height="88" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="1.8"/>
+<rect x="352" y="230" width="12" height="64" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2"/>
+<rect x="436" y="230" width="12" height="64" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2"/>
+<rect x="384" y="230" width="32" height="60" rx="0" fill="#eef2f4" stroke="#1f2a30" stroke-width="2.5"/>
+<polygon points="306,314 362,282 512,282 456,314" fill="#fbe3cd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="306" y="314" width="150" height="66" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2.5"/>
+<polygon points="456,314 512,282 512,348 456,380" fill="#dba878" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M326 380 Q332 362 350 360 L366 346 H402 L420 360 Q438 362 440 380" fill="none" stroke="#c62828" stroke-width="2.2" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<rect x="352" y="264" width="12" height="30" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2"/>
+<rect x="436" y="264" width="12" height="30" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2"/>
+<rect x="384" y="262" width="32" height="34" rx="0" fill="#eef2f4" stroke="#1f2a30" stroke-width="2.5"/>
+<polygon points="290,486 346,454 528,454 472,486" fill="#e6eef2" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="290" y="486" width="182" height="84" rx="0" fill="#cfdbe1" stroke="#1f2a30" stroke-width="2.5"/>
+<polygon points="472,486 528,454 528,538 472,570" fill="#a9b9c1" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(308 452) scale(0.98)">
+<path d="M0 34 Q0 18 14 16 L40 12 L62 -6 H104 L128 12 L150 18 Q158 20 158 34 L140 36 Q136 22 124 22 Q112 22 110 36 H50 Q46 22 34 22 Q22 22 20 36 Z" fill="#7fb2dd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M48 12 L66 -1 H82 V12 Z M88 12 V-1 H101 L118 12 Z" fill="#fff" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<polyline points="548,294 548,406" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="548,420 555.4,401.4 540.6,401.4" fill="#c62828"/>
+<polygon points="548,280 540.6,298.6 555.4,298.6" fill="#c62828"/>
+<g transform="translate(650 320) scale(1.1)">
+<path d="M0 34 Q0 18 14 16 L40 12 L62 -6 H104 L128 12 L150 18 Q158 20 158 34 L140 36 Q136 22 124 22 Q112 22 110 36 H50 Q46 22 34 22 Q22 22 20 36 Z" fill="#7fb2dd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M48 12 L66 -1 H82 V12 Z M88 12 V-1 H101 L118 12 Z" fill="#fff" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<g transform="translate(650 420) scale(1.1)">
+<path d="M0 34 Q0 18 14 16 L40 12 L62 -6 H104 L128 12 L150 18 Q158 20 158 34 L140 36 Q136 22 124 22 Q112 22 110 36 H50 Q46 22 34 22 Q22 22 20 36 Z" fill="#7fb2dd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M48 12 L66 -1 H82 V12 Z M88 12 V-1 H101 L118 12 Z" fill="#fff" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<polygon points="60,592 106,566 236,566 190,592" fill="#dfe6ea" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60,584 106,558 236,558 190,584" fill="#dfe6ea" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60,576 106,550 236,550 190,576" fill="#dfe6ea" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60,568 106,542 236,542 190,568" fill="#dfe6ea" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="590" y="38.8" font-size="25" fill="#1565c0" text-anchor="start" font-weight="700">유압 실린더</text>
+<polyline points="584,32 438,42" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="590" y="268.8" font-size="25" fill="#d9600a" text-anchor="start" font-weight="700">상형</text>
+<polyline points="584,264 506,312" fill="none" stroke="#d9600a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="590" y="548.8" font-size="25" fill="#69757b" text-anchor="start" font-weight="700">하형</text>
+<polyline points="584,540 520,526" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="736" y="506.8" font-size="25" fill="#1565c0" text-anchor="middle" font-weight="700">성형품</text>
+<text x="70" y="620" font-size="23" fill="#69757b" text-anchor="start" font-weight="700">소재(판재)</text>
+</g></svg>

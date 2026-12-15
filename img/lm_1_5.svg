@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" width="860" height="260" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="860" height="260" fill="#fff"/><polygon points="8,66.7 70,66.7 70,50 108,88 70,126 70,109.3 8,109.3" fill="#fdf0e3" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<text x="50" y="95" font-size="20" fill="#1f2a30" text-anchor="middle">입력</text>
+<rect x="114" y="34" width="140" height="108" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="184" y="81.9" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">센서</text><text x="184" y="108.8" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">(Sensor)</text>
+<polygon points="260,66.7 322,66.7 322,50 360,88 322,126 322,109.3 260,109.3" fill="#fdf0e3" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<text x="302" y="95" font-size="20" fill="#1f2a30" text-anchor="middle">출력</text>
+<polygon points="150,232 150,183.3 134,183.3 184,148 234,183.3 218,183.3 218,232" fill="#fdf0e3" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<text x="184" y="210.4" font-size="20" fill="#1f2a30" text-anchor="middle">전원</text>
+<circle cx="480" cy="88" r="62" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5"/>
+<rect x="436" y="66" width="10" height="180" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<rect x="514" y="66" width="10" height="180" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<rect x="440" y="60" width="80" height="56" rx="26" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="480" y="95.3" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">소자</text>
+<circle cx="640" cy="88" r="46" fill="#fff" stroke="#1f2a30" stroke-width="2.5"/>
+<polyline points="640,14 640,42" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="640,42 640,42 620,49.7 660,65 620,80.3 660,95.7 620,111 660,126.3 640,134 640,134" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="640,134 640,162" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="716" y="95.3" font-size="21" fill="#1f2a30" text-anchor="middle">또는</text>
+<polyline points="750,88 758,88 765,105 779,71 793,105 807,71 821,105 835,71 842,88 850,88" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="766,130 784,130 822,44" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="812" y="138.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">t°</text>
+<text x="736" y="215.3" font-size="21" fill="#0b5d63" text-anchor="middle" font-weight="700">서미스터 기호</text></svg>

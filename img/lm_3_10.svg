@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" width="840" height="520" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="840" height="520" fill="#fff"/><rect x="14" y="160" width="20" height="200" rx="0" fill="#b9d7ee" stroke="#1f2a30" stroke-width="2"/>
+<text x="52" y="399.7" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">미러</text>
+<polyline points="262,110 46.5,252.4" fill="none" stroke="#d9600a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="38,258 52.2,255.1 46.3,246.1" fill="#d9600a"/>
+<polyline points="262,168 47.4,254.2" fill="none" stroke="#d9600a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="38,258 52.5,258 48.5,248" fill="#d9600a"/>
+<polyline points="38,262 252.2,319.4" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="262,322 250.4,313.3 247.6,323.7" fill="#c62828"/>
+<polyline points="38,262 253,375.3" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="262,380 252.6,369 247.6,378.5" fill="#c62828"/>
+<path d="M274 104 Q250 140 274 176 Z" fill="#dcebfa" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M274 316 Q250 352 274 388 Z" fill="#dcebfa" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="274" y="60" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<polyline points="316,106 316,126" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="294,124 338,124 316,154" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="294,156 338,156" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="316,156 316,176" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="304,164 286.3,172.9" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="280,176 290,175.2 286.6,168.5" fill="#d9600a"/>
+<polyline points="304,178 286.3,186.9" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="280,190 290,189.2 286.6,182.5" fill="#d9600a"/>
+<polyline points="358,140 396,140" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="396" y="60" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<polyline points="420,158 431,158 431,122 445,122 445,158 456,158" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="316" y="36" font-size="23" fill="#d9600a" text-anchor="middle" font-weight="700">발광부</text>
+<text x="524" y="133.3" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">발진</text><text x="524" y="162.8" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">회로</text>
+<rect x="274" y="280" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<polyline points="296,360 312,360" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="312,338 312,382" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="312,352 332,334 332,322" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="312,368 325.8,380.4" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="332,386 326.7,375.2 320.7,381.9" fill="#1f2a30"/>
+<polyline points="332,386 332,398" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="282,324 298.1,334.2" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="304,338 298.2,329.9 294.2,336.1" fill="#c62828"/>
+<polyline points="282,338 298.1,348.2" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="304,352 298.2,343.9 294.2,350.1" fill="#c62828"/>
+<polyline points="358,360 396,360" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="396" y="280" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<polygon points="420,334 420,386 460,360" fill="#fff" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="438" y="473.3" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">증폭</text><text x="438" y="502.8" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">회로</text>
+<polyline points="480,360 518,360" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="518" y="280" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<path d="M572 326 Q562 316 560 340 L560 380 Q558 404 548 394" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="560" y="473.3" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">변환</text><text x="560" y="502.8" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">회로</text>
+<polyline points="602,360 640,360" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="640" y="280" width="84" height="160" rx="3" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<polyline points="660,360 676,360" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="676,338 676,382" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="676,352 696,334 696,322" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="676,368 689.8,380.4" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,386 690.7,375.2 684.7,381.9" fill="#1f2a30"/>
+<polyline points="696,386 696,398" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="682" y="473.3" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">출력</text><text x="682" y="502.8" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">회로</text>
+<polyline points="724,360 779.9,360" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="790,360 776.5,354.6 776.5,365.4" fill="#1f2a30"/>
+<text x="316" y="480.1" font-size="23" fill="#c62828" text-anchor="middle" font-weight="700">수광부</text></svg>

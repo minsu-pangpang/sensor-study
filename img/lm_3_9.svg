@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1000" height="400" fill="#fff"/><text x="70" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">0.0001 nm</text>
+<polyline points="70,46 70,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="200" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">0.01 nm</text>
+<polyline points="200,46 200,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="372" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">10 nm</text>
+<polyline points="372,46 372,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="490" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">1000 nm</text>
+<polyline points="490,46 490,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="608" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">0.01 cm</text>
+<polyline points="608,46 608,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="728" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">1 cm</text>
+<polyline points="728,46 728,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="844" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">1 m</text>
+<polyline points="844,46 844,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="944" y="30.6" font-size="19" fill="#1f2a30" text-anchor="middle">100 m</text>
+<polyline points="956,46 956,60" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="20" y="60" width="180" height="120" rx="0" fill="#ece6f7" stroke="#1f2a30" stroke-width="2"/>
+<text x="110" y="127.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">감마선</text>
+<rect x="200" y="60" width="172" height="120" rx="0" fill="#e3ebfa" stroke="#1f2a30" stroke-width="2"/>
+<text x="286" y="127.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">X선</text>
+<rect x="372" y="60" width="66" height="120" rx="0" fill="#eadcf7" stroke="#1f2a30" stroke-width="2"/>
+<text x="405" y="126.7" font-size="19" fill="#1f2a30" text-anchor="middle" font-weight="700">자외선</text>
+<rect x="446" y="60" width="234" height="120" rx="0" fill="#fde3e0" stroke="#1f2a30" stroke-width="2"/>
+<text x="563" y="127.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">적외선</text>
+<rect x="680" y="60" width="300" height="120" rx="0" fill="#f3f3ee" stroke="#1f2a30" stroke-width="2"/>
+<text x="830" y="111.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">전파 (Radio waves)</text>
+<text x="830" y="152.3" font-size="18" fill="#1f2a30" text-anchor="middle">Radar   TV   FM          AM</text>
+<rect x="438" y="60" width="8" height="120" rx="0" fill="#7bc96f" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="438,180 446,180 900,268 120,268" fill="#f7f7f7" stroke="#a9b2b6" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="442" y="244.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">가시광선</text>
+<defs><linearGradient id="sp"><stop offset="0" stop-color="#5b1a8b"/><stop offset="0.12" stop-color="#4b2fb5"/><stop offset="0.25" stop-color="#1c5fd0"/><stop offset="0.36" stop-color="#0fa3b1"/><stop offset="0.46" stop-color="#19a84a"/><stop offset="0.56" stop-color="#b8d520"/><stop offset="0.6" stop-color="#f7e017"/><stop offset="0.68" stop-color="#f59a1b"/><stop offset="0.8" stop-color="#e8431f"/><stop offset="1" stop-color="#b3001b"/></linearGradient></defs>
+<rect x="120" y="268" width="780" height="70" rx="0" fill="url(#sp)" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="159,338 159,352" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="159" y="381" font-size="20" fill="#1f2a30" text-anchor="middle">400 nm</text>
+<polyline points="198,338 198,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="237,338 237,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="276,338 276,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="315,338 315,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="354,338 354,352" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="354" y="381" font-size="20" fill="#1f2a30" text-anchor="middle">500 nm</text>
+<polyline points="393,338 393,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="432,338 432,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="471,338 471,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="510,338 510,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="549,338 549,352" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="549" y="381" font-size="20" fill="#1f2a30" text-anchor="middle">600 nm</text>
+<polyline points="588,338 588,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="627,338 627,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="666,338 666,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="705,338 705,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="744,338 744,352" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="744" y="381" font-size="20" fill="#1f2a30" text-anchor="middle">700 nm</text>
+<polyline points="783,338 783,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="822,338 822,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="861,338 861,346" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/></svg>

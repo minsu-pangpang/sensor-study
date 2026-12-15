@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="760" height="420" fill="#fff"/><polyline points="200,340 200,34.1" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="200,24 194.6,37.5 205.4,37.5" fill="#1f2a30"/>
+<polyline points="200,340 729.9,340" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="740,340 726.5,334.6 726.5,345.4" fill="#1f2a30"/>
+<polyline points="191,130 209,130" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="186" y="110.5" font-size="21" fill="#c62828" text-anchor="end" font-weight="700">접점 폐쇄</text><text x="186" y="137.3" font-size="21" fill="#c62828" text-anchor="end" font-weight="700">전류 흐름</text><text x="186" y="164.2" font-size="21" fill="#c62828" text-anchor="end" font-weight="700">램프 점등</text>
+<text x="186" y="286.5" font-size="21" fill="#1565c0" text-anchor="end" font-weight="700">접점 개방</text><text x="186" y="313.4" font-size="21" fill="#1565c0" text-anchor="end" font-weight="700">전류 차단</text><text x="186" y="340.2" font-size="21" fill="#1565c0" text-anchor="end" font-weight="700">램프 소등</text>
+<polyline points="200,339 470,339 470,130 690,130" fill="none" stroke="#0b5d63" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="200,334 200,347" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="200" y="377.4" font-size="21" fill="#1f2a30" text-anchor="middle">0℃</text>
+<polyline points="430,334 430,347" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="430" y="377.4" font-size="21" fill="#1f2a30" text-anchor="middle">100℃</text>
+<polyline points="660,334 660,347" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="660" y="377.4" font-size="21" fill="#1f2a30" text-anchor="middle">200℃</text>
+<text x="720" y="323" font-size="20" fill="#1f2a30" text-anchor="middle">온도</text></svg>

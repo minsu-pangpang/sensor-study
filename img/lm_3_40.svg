@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1200" height="510" fill="#fff"/><g transform="translate(90 60)">
+<rect x="0" y="0" width="400" height="320" rx="0" fill="#b4bfc4" stroke="#1f2a30" stroke-width="3"/>
+<path d="M280 206 V180 H108 V100 H100 V48 H286 V164 H298 V262 H276 V206 Z" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="136" y="100" width="140" height="64" rx="0" fill="#b4bfc4" stroke="#1f2a30" stroke-width="2.8"/>
+<path d="M42 320 V206 H60 V48 H100 V100 H78 V224 H280 V246 H76 V320 Z" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M106 0 V36 H98 V48 H140 V36 H132 V0 Z" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="108" y="92" width="27" height="16" rx="0" fill="#fff"/>
+<rect x="99" y="44" width="40" height="8" rx="0" fill="#fff"/>
+<rect x="116" y="68" width="64" height="14" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.5"/>
+<rect x="72" y="50" width="44" height="50" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8"/>
+<rect x="180" y="50" width="40" height="50" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8"/>
+<polyline points="220,75 220,75 224.6,95 233.7,55 242.9,95 252,55 261.1,95 270.3,55 279.4,95 284,75 284,75" fill="none" stroke="#1f2a30" stroke-width="3.2" stroke-linejoin="round"/>
+<polygon points="264,235 296,222 352,222 352,248 296,248" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="350" y="212" width="58" height="46" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2.8"/>
+<rect x="408" y="184" width="22" height="102" rx="6" fill="#8f9ba1" stroke="#1f2a30" stroke-width="3"/>
+<polyline points="411,194 427,194" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,204 427,204" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,214 427,214" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,224 427,224" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,234 427,234" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,244 427,244" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,254 427,254" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,264 427,264" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,274 427,274" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g transform="translate(690 60)">
+<rect x="0" y="0" width="400" height="320" rx="0" fill="#b4bfc4" stroke="#1f2a30" stroke-width="3"/>
+<path d="M280 206 V180 H108 V100 H100 V48 H286 V164 H298 V262 H276 V206 Z" fill="#ffd59e" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="136" y="100" width="140" height="64" rx="0" fill="#b4bfc4" stroke="#1f2a30" stroke-width="2.8"/>
+<path d="M42 320 V206 H60 V48 H100 V100 H78 V224 H280 V246 H76 V320 Z" fill="#ef9a9a" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M106 0 V36 H98 V48 H140 V36 H132 V0 Z" fill="#fff3b8" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="108" y="92" width="27" height="16" rx="0" fill="#ffd59e"/>
+<rect x="99" y="44" width="40" height="8" rx="0" fill="#fff3b8"/>
+<rect x="126" y="68" width="64" height="14" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.5"/>
+<rect x="82" y="50" width="44" height="50" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8"/>
+<rect x="190" y="50" width="40" height="50" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8"/>
+<polyline points="230,75 230,75 233.9,95 241.6,55 249.3,95 257,55 264.7,95 272.4,55 280.1,95 284,75 284,75" fill="none" stroke="#1f2a30" stroke-width="3.2" stroke-linejoin="round"/>
+<polygon points="264,235 296,222 352,222 352,248 296,248" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="350" y="212" width="58" height="46" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2.8"/>
+<rect x="408" y="184" width="22" height="102" rx="6" fill="#8f9ba1" stroke="#1f2a30" stroke-width="3"/>
+<polyline points="411,194 427,194" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,204 427,204" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,214 427,214" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,224 427,224" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,234 427,234" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,244 427,244" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,254 427,254" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,264 427,264" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="411,274 427,274" fill="none" stroke="#1f2a30" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<text x="130" y="37.2" font-size="32" fill="#0b5d63" text-anchor="middle" font-weight="700">1</text>
+<polyline points="136,44 182,128" fill="none" stroke="#0b5d63" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="182" cy="128" r="6" fill="#0b5d63"/>
+<text x="460" y="443.2" font-size="32" fill="#0b5d63" text-anchor="middle" font-weight="700">2</text>
+<polyline points="452,412 410,300" fill="none" stroke="#0b5d63" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="410" cy="300" r="6" fill="#0b5d63"/>
+<text x="60" y="494.4" font-size="24" fill="#0b5d63" text-anchor="start" font-weight="700">1 : 압력보상 스풀   2 : 교축부(조절나사)</text>
+<polyline points="809,58 809,26.6" fill="none" stroke="#d9600a" stroke-width="4.5" stroke-linejoin="round"/>
+<polygon points="809,14 802.3,30.7 815.7,30.7" fill="#d9600a"/>
+<polyline points="749,440 749,400.6" fill="none" stroke="#c62828" stroke-width="4.5" stroke-linejoin="round"/>
+<polygon points="749,388 742.3,404.7 755.7,404.7" fill="#c62828"/>
+<polyline points="700,44 766,116" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="700" y="34.1" font-size="29" fill="#1f2a30" text-anchor="middle" font-weight="700">A<tspan font-size="19.7" dy="6.4">P1</tspan></text>
+<polyline points="862,44 812,76" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="862" y="34.1" font-size="29" fill="#1f2a30" text-anchor="middle" font-weight="700">p<tspan font-size="19.7" dy="6.4">3</tspan></text>
+<polyline points="960,44 892,116" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="960" y="34.1" font-size="29" fill="#1f2a30" text-anchor="middle" font-weight="700">A<tspan font-size="19.7" dy="6.4">P2</tspan></text>
+<polyline points="880,390 880,296" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="880" y="418.1" font-size="29" fill="#1f2a30" text-anchor="middle" font-weight="700">p<tspan font-size="19.7" dy="6.4">1</tspan></text>
+<polyline points="1010,390 980,316" fill="none" stroke="#69757b" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1010" y="418.1" font-size="29" fill="#1f2a30" text-anchor="middle" font-weight="700">p<tspan font-size="19.7" dy="6.4">2</tspan></text>
+<polyline points="630,135 747.4,135" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="760,135 743.3,128.3 743.3,141.7" fill="#c62828"/>
+<text x="608" y="145.2" font-size="29" fill="#c62828" text-anchor="middle" font-weight="700">F<tspan font-size="19.7" dy="6.4">1</tspan></text>
+<polyline points="1150,135 926.6,135" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="914,135 930.7,141.7 930.7,128.3" fill="#1565c0"/>
+<text x="1172" y="145.2" font-size="29" fill="#1565c0" text-anchor="middle" font-weight="700">F<tspan font-size="19.7" dy="6.4">2</tspan></text>
+<text x="945" y="479.8" font-size="28" fill="#c62828" text-anchor="middle" font-weight="700">p<tspan font-size="19" dy="6.2">1</tspan><tspan dy="-6.2"> − p</tspan><tspan font-size="19" dy="6.2">2</tspan><tspan dy="-6.2"> = Δp (일정)</tspan></text></svg>

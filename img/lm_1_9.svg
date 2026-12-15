@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 530" width="780" height="530" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="780" height="530" fill="#fff"/><polyline points="170,430 170,32.1" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="170,22 164.6,35.5 175.4,35.5" fill="#1f2a30"/>
+<polyline points="170,430 609.9,430" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="620,430 606.5,424.6 606.5,435.4" fill="#1f2a30"/>
+<text x="170" y="15.5" font-size="10" fill="#1f2a30" text-anchor="middle"></text>
+<text x="154" y="33.4" font-size="21" fill="#1f2a30" text-anchor="end" font-weight="700">mmHg</text>
+<text x="640" y="463.4" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">℃</text>
+<polyline points="170,430 580,45" fill="none" stroke="#0b5d63" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="162,64 178,64" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="154" y="71.3" font-size="21" fill="#1f2a30" text-anchor="end">80</text>
+<text x="154" y="433.4" font-size="21" fill="#1f2a30" text-anchor="end">0</text>
+<polyline points="560,422 560,438" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="560" y="463.4" font-size="21" fill="#1f2a30" text-anchor="middle">100</text>
+<text x="170" y="463.4" font-size="21" fill="#1f2a30" text-anchor="middle">-20</text>
+<polyline points="92,338.5 267.5,338.5" fill="none" stroke="#d9600a" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="267.5,338.5 267.5,504" fill="none" stroke="#d9600a" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="92,283.6 326,283.6" fill="none" stroke="#d9600a" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="326,283.6 326,504" fill="none" stroke="#d9600a" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<text x="66" y="318.8" font-size="22" fill="#d9600a" text-anchor="middle" font-weight="700">Δh1</text>
+<polyline points="104,330.8 104,291.3" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104,283.6 99.9,293.8 108.1,293.8" fill="#d9600a"/>
+<polygon points="104,338.5 108.1,328.3 99.9,328.3" fill="#d9600a"/>
+<polyline points="275.2,492 318.3,492" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="326,492 315.8,487.9 315.8,496.1" fill="#d9600a"/>
+<polygon points="267.5,492 277.7,496.1 277.7,487.9" fill="#d9600a"/>
+<text x="296.8" y="521.7" font-size="22" fill="#d9600a" text-anchor="middle" font-weight="700">ΔT1</text>
+<polyline points="92,201.2 413.8,201.2" fill="none" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="413.8,201.2 413.8,504" fill="none" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="92,146.3 472.2,146.3" fill="none" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="472.2,146.3 472.2,504" fill="none" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<text x="66" y="181.5" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">Δh2</text>
+<polyline points="104,193.6 104,154" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104,146.3 99.9,156.6 108.1,156.6" fill="#1565c0"/>
+<polygon points="104,201.2 108.1,191 99.9,191" fill="#1565c0"/>
+<polyline points="421.4,492 464.6,492" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="472.2,492 462,487.9 462,496.1" fill="#1565c0"/>
+<polygon points="413.8,492 424,496.1 424,487.9" fill="#1565c0"/>
+<text x="443" y="521.7" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">ΔT2</text>
+<text x="600" y="238.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">ΔT1</text>
+<polyline points="572,248 628,248" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="600" y="276.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">Δh1</text>
+<text x="650" y="257.1" font-size="26" fill="#1f2a30" text-anchor="middle">=</text>
+<text x="700" y="238.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">ΔT2</text>
+<polyline points="672,248 728,248" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="700" y="276.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">Δh2</text></svg>

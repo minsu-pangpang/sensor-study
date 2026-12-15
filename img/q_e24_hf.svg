@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="900" height="270" fill="#fff"/><rect x="14" y="24" width="22" height="214" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2"/>
+<text x="4" y="259.9" font-size="17" fill="#1f2a30" text-anchor="start">검출물체</text>
+<ellipse cx="116" cy="74" rx="68" ry="42" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(14 116 74)"/>
+<ellipse cx="128" cy="80" rx="54" ry="33" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(14 128 80)"/>
+<ellipse cx="140" cy="86" rx="40" ry="24" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(14 140 86)"/>
+<ellipse cx="152" cy="92" rx="26" ry="15" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(14 152 92)"/>
+<ellipse cx="116" cy="190" rx="68" ry="42" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(-14 116 190)"/>
+<ellipse cx="128" cy="184" rx="54" ry="33" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(-14 128 184)"/>
+<ellipse cx="140" cy="178" rx="40" ry="24" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(-14 140 178)"/>
+<ellipse cx="152" cy="172" rx="26" ry="15" fill="none" stroke="#d9600a" stroke-width="2" stroke-dasharray="6 4" transform="rotate(-14 152 172)"/>
+<text x="116" y="21" font-size="20" fill="#d9600a" text-anchor="middle" font-weight="700">고주파 자기장</text>
+<rect x="206" y="50" width="616" height="172" rx="6" fill="#eef1f2" stroke="#0b5d63" stroke-width="3"/>
+<rect x="224" y="76" width="210" height="120" rx="4" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<rect x="474" y="76" width="160" height="120" rx="4" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="554" y="129.6" font-size="22" fill="#1f2a30" text-anchor="middle">발진상태</text><text x="554" y="157.8" font-size="22" fill="#1f2a30" text-anchor="middle">검출회로</text>
+<rect x="674" y="76" width="130" height="120" rx="4" fill="#fff" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="739" y="143.7" font-size="22" fill="#1f2a30" text-anchor="middle">출력회로</text>
+<path d="M256 90 q-26 8 0 16 q-26 8 0 16 q-26 8 0 16 q-26 8 0 16 q-26 8 0 16 q-26 8 0 16" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="256,90 290,90 290,128" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="256,186 290,186 290,138" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="278,129 302,129" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="278,138 302,138" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="368" cy="136" r="26" fill="#fff8ef" stroke="#d9600a" stroke-width="2.5"/>
+<text x="368" y="145.8" font-size="28" fill="#d9600a" text-anchor="middle" font-weight="700">A</text>
+<polyline points="434,136 474,136" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="634,136 674,136" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="804,136 875.9,136" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="886,136 872.5,130.6 872.5,141.4" fill="#1f2a30"/>
+<polyline points="244,186 232,240" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="236" y="259" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">검출코일</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" width="980" height="300" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="980" height="300" fill="#fff"/><path d="M96 78 Q114 88 136 86 H324 Q346 88 364 78 C420 74 420 166 364 162 Q346 152 324 154 H136 Q114 152 96 162 C40 166 40 74 96 78 Z" fill="#a5d48a" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M100 94 H360 Q396 120 360 146 H100 Q64 120 100 94 Z" fill="#e6f3fb" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="12" y="108" width="232" height="8" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="1.8"/>
+<rect x="220" y="124" width="228" height="8" rx="0" fill="#a9b2b6" stroke="#1f2a30" stroke-width="1.8"/>
+<text x="100" y="29.7" font-size="22" fill="#3f8f2a" text-anchor="middle" font-weight="700">유리튜브</text>
+<polyline points="108,38 126,75.5" fill="none" stroke="#3f8f2a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="130,84 129.1,70.6 120.1,74.9" fill="#3f8f2a"/>
+<text x="320" y="29.7" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">불활성 가스</text>
+<polyline points="322,38 308.3,90.9" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="306,100 313.9,89.2 304.3,86.7" fill="#1565c0"/>
+<text x="50" y="211.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">리드핀</text>
+<polyline points="40,188 29.6,129.2" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="28,120 25.3,133.1 35.1,131.4" fill="#1f2a30"/>
+<text x="232" y="219.7" font-size="22" fill="#c62828" text-anchor="middle" font-weight="700">접점</text>
+<polyline points="232,196 232,143.4" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="232,134 227,146.4 237,146.4" fill="#c62828"/>
+<text x="424" y="211.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">리드핀</text>
+<polyline points="426,188 432.6,145.3" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="434,136 427.2,147.5 437,149.1" fill="#1f2a30"/>
+<text x="230" y="284.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">OFF 상태</text>
+<polyline points="490,20 490,280" fill="none" stroke="#d5dadd" stroke-width="2" stroke-dasharray="6 6" stroke-linejoin="round"/>
+<defs><linearGradient id="sn"><stop offset="0" stop-color="#1565c0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#d32f2f"/></linearGradient><linearGradient id="ns"><stop offset="0" stop-color="#d32f2f"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#1565c0"/></linearGradient></defs>
+<path d="M616 78 Q634 88 656 86 H824 Q846 88 864 78 C920 74 920 166 864 162 Q846 152 824 154 H656 Q634 152 616 162 C560 166 560 74 616 78 Z" fill="#a5d48a" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M620 94 H860 Q896 120 860 146 H620 Q584 120 620 94 Z" fill="#e6f3fb" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="546,110 752,112 752,120 546,118" fill="url(#sn)" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="728,120 942,122 942,130 728,128" fill="url(#sn)" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="528" y="122.8" font-size="25" fill="#1565c0" text-anchor="middle" font-weight="700">S</text>
+<text x="962" y="134.8" font-size="25" fill="#c62828" text-anchor="middle" font-weight="700">N</text>
+<text x="740" y="105.3" font-size="21" fill="#c62828" text-anchor="middle" font-weight="700">N</text>
+<text x="740" y="149.3" font-size="21" fill="#1565c0" text-anchor="middle" font-weight="700">S</text>
+<rect x="660" y="192" width="160" height="28" rx="0" fill="url(#ns)" stroke="#1f2a30" stroke-width="2"/>
+<text x="626" y="213.7" font-size="22" fill="#c62828" text-anchor="middle" font-weight="700">N극</text>
+<text x="854" y="213.7" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">S극</text>
+<text x="740" y="246.3" font-size="18" fill="#69757b" text-anchor="middle">영구 자석</text>
+<text x="740" y="284.4" font-size="24" fill="#c62828" text-anchor="middle" font-weight="700">ON 상태</text></svg>

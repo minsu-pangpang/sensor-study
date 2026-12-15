@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="920" height="380" fill="#fff"/><path d="M150 172 C330 60 640 90 690 160 C730 250 560 330 150 210" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="3 5" stroke-linejoin="round"/>
+<rect x="150" y="160" width="226" height="44" rx="0" fill="#ef9a9a"/>
+<polyline points="150,164 363.9,164" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="374,164 360.5,158.6 360.5,169.4" fill="#c62828"/>
+<polyline points="150,182 363.9,182" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="374,182 360.5,176.6 360.5,187.4" fill="#c62828"/>
+<polyline points="150,200 363.9,200" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="374,200 360.5,194.6 360.5,205.4" fill="#c62828"/>
+<rect x="376" y="136" width="18" height="92" rx="0" fill="#1f2a30" stroke="#1f2a30" stroke-width="2"/>
+<text x="385" y="119.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="6.2" paint-order="stroke" stroke-linejoin="round">검출물체</text>
+<g transform="translate(50 142) scale(1 1)">
+<rect x="0" y="0" width="100" height="160" rx="4" fill="#9aa4a9" stroke="#1f2a30" stroke-width="2.5"/>
+<rect x="80" y="0" width="20" height="160" rx="0" fill="#7d888e" stroke="#1f2a30" stroke-width="2"/>
+<path d="M100 25 a15 15 0 0 0 0 30 Z" fill="#fff" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 86 a8 8 0 0 0 0 16 Z" fill="#2e9e3f" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="-8" y="126" width="8" height="24" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<path d="M-8 134 Q-34 134 -40 156" fill="none" stroke="#69757b" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<g transform="translate(690 142) scale(-1 1)">
+<rect x="0" y="0" width="100" height="160" rx="4" fill="#9aa4a9" stroke="#1f2a30" stroke-width="2.5"/>
+<rect x="80" y="0" width="20" height="160" rx="0" fill="#7d888e" stroke="#1f2a30" stroke-width="2"/>
+<path d="M100 25 a15 15 0 0 0 0 30 Z" fill="#fff" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 86 a8 8 0 0 0 0 16 Z" fill="#2e9e3f" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M0 20 a8 8 0 0 0 0 16 Z" fill="#f2c500" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="-8" y="126" width="8" height="24" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<path d="M-8 134 Q-34 134 -40 156" fill="none" stroke="#69757b" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<text x="100" y="340.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">발광부</text>
+<text x="640" y="340.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">수광부</text>
+<g transform="translate(620 48) scale(0.72)">
+<polyline points="30,-46 30,0" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="30,62 30,108" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="0" y="0" width="60" height="62" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2.2"/>
+<polygon points="14,6 23,15 14,24 5,15" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="10,15 18,15" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="16,36 46,36" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="24,29 24,43 35.9,36" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="36.6,29 36.6,43" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="42,16 37.1,22.2" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="34,26 40.1,22.5 36,19.3" fill="#1f2a30"/>
+<polyline points="50,20 45.3,25.3" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="42,29 48.3,25.9 44.4,22.4" fill="#1f2a30"/>
+<polyline points="10,54 24,54" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="24,54 40,47" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="40,54 52,54" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<g transform="translate(730 48) scale(0.72)">
+<polyline points="30,-46 30,0" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="30,62 30,108" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="0" y="0" width="60" height="62" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2.2"/>
+<polygon points="14,6 23,15 14,24 5,15" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="10,15 18,15" fill="none" stroke="#1f2a30" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="16,36 46,36" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="24,29 24,43 35.9,36" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="36.6,29 36.6,43" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="42,16 37.1,22.2" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="34,26 40.1,22.5 36,19.3" fill="#1f2a30"/>
+<polyline points="50,20 45.3,25.3" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="42,29 48.3,25.9 44.4,22.4" fill="#1f2a30"/>
+<polyline points="10,54 24,54" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="24,54 40,47" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="40,54 52,54" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="60,31 108,31" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="68,22 76,22 76,10 88,10 88,22 96,22" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+</g></svg>

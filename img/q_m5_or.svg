@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="420" height="360" fill="#fff"/><polyline points="40,56 370,56" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="86" y="36.8" font-size="25" fill="#c62828" text-anchor="middle" font-weight="700">DC 24V</text>
+<circle cx="130" cy="56" r="7" fill="#1f2a30"/>
+<polyline points="130,56 130,130" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="130,196 88,136" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="130,196 130,272" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="52,166 108,166" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-dasharray="9 6" stroke-linejoin="round"/>
+<text x="46" y="144.5" font-size="30" fill="#0b5d63" text-anchor="middle" font-weight="700">X</text>
+<circle cx="300" cy="56" r="7" fill="#1f2a30"/>
+<polyline points="300,56 300,130" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="300,196 258,136" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="300,196 300,272" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="222,166 278,166" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-dasharray="9 6" stroke-linejoin="round"/>
+<text x="216" y="144.5" font-size="30" fill="#0b5d63" text-anchor="middle" font-weight="700">Y</text>
+<polyline points="130,272 300,272" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="215" cy="272" r="7" fill="#1f2a30"/>
+<polyline points="215,272 215,340" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="246" y="331.2" font-size="32" fill="#d9600a" text-anchor="middle" font-weight="700">A</text></svg>

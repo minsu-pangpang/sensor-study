@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1040" height="500" fill="#fff"/><rect x="110" y="80" width="340" height="340" rx="6" fill="#a9b2b6" stroke="#1f2a30" stroke-width="3"/>
+<rect x="126" y="90" width="308" height="300" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2.5"/>
+<path d="M152 344 V176 Q152 166 162 166 H300" fill="none" stroke="#1f2a30" stroke-width="16" stroke-linejoin="round"/>
+<path d="M152 342 V176 Q152 166 162 166 H298" fill="none" stroke="#b7c0c5" stroke-width="11" stroke-linejoin="round"/>
+<rect x="160" y="206" width="110" height="100" rx="0" fill="#f2d9a8" stroke="#1f2a30" stroke-width="2.5"/>
+<polyline points="172,206 172,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="183,206 183,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="194,206 194,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="205,206 205,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="216,206 216,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="227,206 227,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="238,206 238,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="249,206 249,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="260,206 260,306" fill="none" stroke="#d9600a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="156" y="196" width="10" height="120" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.2"/>
+<rect x="264" y="196" width="10" height="120" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.2"/>
+<rect x="222" y="238" width="66" height="34" rx="0" fill="#8f9ba1" stroke="#1f2a30" stroke-width="3"/>
+<rect x="172" y="134" width="10" height="30" rx="0" fill="#b7c0c5" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="182,144 182,144 186.2,153 194.5,135 202.8,153 211.1,135 219.4,153 227.7,135 236,153 244.3,135 252.6,153 260.9,135 269.2,153 277.5,135 285.8,153 290,144 290,144" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="290,134 304,134 316,326 302,326" fill="#1565c0" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="312,190 330,232 322,330 338,360" fill="none" stroke="#c79a3e" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="338" cy="362" r="7" fill="#c62828" stroke="#1f2a30" stroke-width="2"/>
+<path d="M324 208 C350 150 396 170 398 300 V460" fill="none" stroke="#1f2a30" stroke-width="5" stroke-linejoin="round"/>
+<path d="M182 306 C182 340 196 350 196 460" fill="none" stroke="#1f2a30" stroke-width="5" stroke-linejoin="round"/>
+<path d="M256 306 C256 340 240 350 240 460" fill="none" stroke="#1f2a30" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="312,362 312,460" fill="none" stroke="#c79a3e" stroke-width="8" stroke-linejoin="round"/>
+<polyline points="348,362 348,460" fill="none" stroke="#c79a3e" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="316" cy="362" r="6" fill="#c62828" stroke="#1f2a30" stroke-width="2"/>
+<text x="192" y="489.1" font-size="26" fill="#1f2a30" text-anchor="middle" font-weight="700">A1</text>
+<text x="242" y="489.1" font-size="26" fill="#1f2a30" text-anchor="middle" font-weight="700">A2</text>
+<text x="310" y="489.1" font-size="26" fill="#1f2a30" text-anchor="middle" font-weight="700">4</text>
+<text x="350" y="489.1" font-size="26" fill="#1f2a30" text-anchor="middle" font-weight="700">2</text>
+<text x="398" y="489.1" font-size="26" fill="#1f2a30" text-anchor="middle" font-weight="700">1</text>
+<polyline points="226,48 222,140" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="222" cy="140" r="5" fill="#c62828"/>
+<text x="226" y="40.5" font-size="30" fill="#c62828" text-anchor="middle" font-weight="700" font-style="italic">3</text>
+<polyline points="288,48 246,214" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="246" cy="214" r="5" fill="#d9600a"/>
+<text x="288" y="40.5" font-size="30" fill="#d9600a" text-anchor="middle" font-weight="700" font-style="italic">2</text>
+<polyline points="350,48 301,176" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="301" cy="176" r="5" fill="#1565c0"/>
+<text x="350" y="40.5" font-size="30" fill="#1565c0" text-anchor="middle" font-weight="700" font-style="italic">1</text>
+<polyline points="66,330 232,258" fill="none" stroke="#69757b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="232" cy="258" r="5" fill="#69757b"/>
+<text x="50" y="346.5" font-size="30" fill="#69757b" text-anchor="middle" font-weight="700" font-style="italic">4</text>
+<rect x="580" y="230" width="66" height="38" rx="0" fill="#fdf0e3" stroke="#d9600a" stroke-width="3"/>
+<polyline points="613,204 613,230" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="613,268 613,294" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="546" y="259.5" font-size="30" fill="#d9600a" text-anchor="middle" font-weight="700">K1</text>
+<text x="640" y="214.1" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">A1</text>
+<text x="640" y="302.1" font-size="23" fill="#1f2a30" text-anchor="middle" font-weight="700">A2</text>
+<polyline points="646,249 944,249" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-dasharray="10 7" stroke-linejoin="round"/>
+<polyline points="708,150 708,218" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="708,284 678,222" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="708,284 708,344" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="734" y="176.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">13</text>
+<text x="734" y="338.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">14</text>
+<polyline points="792,150 792,218" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="792,284 762,222" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="792,284 792,344" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="818" y="176.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">23</text>
+<text x="818" y="338.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">24</text>
+<polyline points="876,150 876,218" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="876,284 846,222" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="876,284 876,344" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="902" y="176.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">33</text>
+<text x="902" y="338.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">34</text>
+<polyline points="960,150 960,218" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="960,284 930,222" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="960,284 960,344" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="986" y="176.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">43</text>
+<text x="986" y="338.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">44</text>
+<text x="580" y="404.4" font-size="24" fill="#1565c0" text-anchor="start" font-weight="700">1 : 접점 플레이트</text>
+<text x="830" y="404.4" font-size="24" fill="#d9600a" text-anchor="start" font-weight="700">2 : 코일</text>
+<text x="580" y="448.4" font-size="24" fill="#c62828" text-anchor="start" font-weight="700">3 : 스프링</text>
+<text x="830" y="448.4" font-size="24" fill="#69757b" text-anchor="start" font-weight="700">4 : 코어</text></svg>

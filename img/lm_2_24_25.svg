@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1228 444" width="1228" height="444" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1228" height="444" fill="#fff"/><rect x="12" y="48" width="24" height="88" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="2"/>
+<text x="4" y="160.3" font-size="18" fill="#1f2a30" text-anchor="start">검출물체</text>
+<g transform="translate(50 92) scale(0.88)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="207,87.1 236,58 250,58" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="207,92 236,92 250,92" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="207,96.9 236,126 250,126" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<text x="244" y="51.3" font-size="18" fill="#8a4b16" text-anchor="start" font-weight="700">갈색</text>
+<text x="244" y="85.3" font-size="18" fill="#1f2a30" text-anchor="start" font-weight="700">흑색</text>
+<text x="244" y="119.3" font-size="18" fill="#1565c0" text-anchor="start" font-weight="700">청색</text>
+<rect x="12" y="282" width="24" height="88" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="2"/>
+<text x="4" y="394.3" font-size="18" fill="#1f2a30" text-anchor="start">검출물체</text>
+<g transform="translate(50 326) scale(0.88)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="207,321.1 236,292 250,292" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="207,326 236,326 250,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="207,330.9 236,360 250,360" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<text x="244" y="285.3" font-size="18" fill="#8a4b16" text-anchor="start" font-weight="700">갈색</text>
+<text x="244" y="319.3" font-size="18" fill="#1f2a30" text-anchor="start" font-weight="700">흑색</text>
+<text x="244" y="353.3" font-size="18" fill="#1565c0" text-anchor="start" font-weight="700">청색</text>
+<polyline points="250,58 296,58 296,20" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="296,20 560,20 560,205" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="250,360 296,360 296,420" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="296,420 560,420 560,235" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="542,205 578,205" fill="none" stroke="#1f2a30" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="551,215 569,215" fill="none" stroke="#1f2a30" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="542,225 578,225" fill="none" stroke="#1f2a30" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="551,235 569,235" fill="none" stroke="#1f2a30" stroke-width="6" stroke-linejoin="round"/>
+<text x="590" y="202.4" font-size="24" fill="#c62828" text-anchor="middle" font-weight="700">+</text>
+<text x="590" y="252.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">−</text>
+<polyline points="250,292 318,292 318,20" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="318" cy="20" r="6" fill="#8a4b16"/>
+<polyline points="250,126 340,126 340,420" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="340" cy="420" r="6" fill="#1565c0"/>
+<polyline points="250,92 408,92" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<rect x="408" y="68" width="78" height="48" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="447" y="99.3" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">부하</text>
+<polyline points="486,92 516,92 516,20" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="516" cy="20" r="6" fill="#1f2a30"/>
+<polyline points="250,326 376,326 376,92" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="376" cy="92" r="6" fill="#1f2a30"/>
+<rect x="628" y="48" width="24" height="88" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="2"/>
+<text x="620" y="160.3" font-size="18" fill="#1f2a30" text-anchor="start">검출물체</text>
+<g transform="translate(666 92) scale(0.88)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="823,87.1 852,58 866,58" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="823,92 852,92 866,92" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="823,96.9 852,126 866,126" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<text x="860" y="51.3" font-size="18" fill="#8a4b16" text-anchor="start" font-weight="700">갈색</text>
+<text x="860" y="85.3" font-size="18" fill="#1f2a30" text-anchor="start" font-weight="700">흑색</text>
+<text x="860" y="119.3" font-size="18" fill="#1565c0" text-anchor="start" font-weight="700">청색</text>
+<rect x="628" y="282" width="24" height="88" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="2"/>
+<text x="620" y="394.3" font-size="18" fill="#1f2a30" text-anchor="start">검출물체</text>
+<g transform="translate(666 326) scale(0.88)">
+<rect x="0" y="-27" width="18" height="54" rx="0" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2"/>
+<rect x="18" y="-32" width="78" height="64" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="26,-32 26,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="36.5,-32 36.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="47,-32 47,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="57.5,-32 57.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="68,-32 68,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="78.5,-32 78.5,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="89,-32 89,32" fill="none" stroke="#69757b" stroke-width="1" stroke-linejoin="round"/>
+<rect x="36" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<rect x="54" y="-42" width="14" height="84" rx="4" fill="#f3f5f6" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="36,-20 50,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="36,20 50,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,-20 68,-20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54,20 68,20" fill="none" stroke="#1f2a30" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="50" y="-46" width="4" height="92" rx="0" fill="#1f2a30"/>
+<rect x="96" y="-30" width="34" height="60" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="130,-26 142,-18 152,-24 152,24 142,18 130,26" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="152" y="-8" width="26" height="16" rx="0" fill="#69757b" stroke="#1f2a30" stroke-width="1.5"/>
+</g>
+<polyline points="823,321.1 852,292 866,292" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="823,326 852,326 866,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="823,330.9 852,360 866,360" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<text x="860" y="285.3" font-size="18" fill="#8a4b16" text-anchor="start" font-weight="700">갈색</text>
+<text x="860" y="319.3" font-size="18" fill="#1f2a30" text-anchor="start" font-weight="700">흑색</text>
+<text x="860" y="353.3" font-size="18" fill="#1565c0" text-anchor="start" font-weight="700">청색</text>
+<polyline points="866,58 912,58 912,20" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="912,20 1176,20 1176,205" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="866,360 912,360 912,420" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="912,420 1176,420 1176,235" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1158,205 1194,205" fill="none" stroke="#1f2a30" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1167,215 1185,215" fill="none" stroke="#1f2a30" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="1158,225 1194,225" fill="none" stroke="#1f2a30" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="1167,235 1185,235" fill="none" stroke="#1f2a30" stroke-width="6" stroke-linejoin="round"/>
+<text x="1206" y="202.4" font-size="24" fill="#c62828" text-anchor="middle" font-weight="700">+</text>
+<text x="1206" y="252.4" font-size="24" fill="#1565c0" text-anchor="middle" font-weight="700">−</text>
+<polyline points="866,292 934,292 934,20" fill="none" stroke="#8a4b16" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="934" cy="20" r="6" fill="#8a4b16"/>
+<polyline points="866,126 956,126 956,420" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="956" cy="420" r="6" fill="#1565c0"/>
+<polyline points="866,326 1024,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1024" y="302" width="78" height="48" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="1063" y="333.4" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">부하</text>
+<polyline points="1102,326 1132,326 1132,420" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="1132" cy="420" r="6" fill="#1f2a30"/>
+<polyline points="866,92 992,92 992,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="992" cy="326" r="6" fill="#1f2a30"/></svg>

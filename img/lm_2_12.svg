@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="820" height="420" fill="#fff"/><path d="M50 190 H776 V316 q0 12 -12 12 H50 Z" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="66,122 776,122 728,180 14,180" fill="#eef1f2" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="14,180 728,180 728,192 14,192" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="728,180 776,122 776,134 728,192" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="148" y="192" width="64" height="84" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<path d="M148 202 Q180 210 212 202" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 213 Q180 221 212 213" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 224 Q180 232 212 224" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 235 Q180 243 212 235" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 246 Q180 254 212 246" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 257 Q180 265 212 257" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M148 268 Q180 276 212 268" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="151.8" y="276" width="56.3" height="34" rx="5" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="173,310 187,310 183,348 177,348" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="136,146 156,134 204,134 224,146 224,158 202,170 158,170 136,158" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="136,146 158,158 202,158 224,146" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="158,158 158,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="202,158 202,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M146 118 V142 A34 13 0 0 0 214 142 V118" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="180" cy="118" rx="34" ry="13" fill="#fbe3cd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="180,24 180,104" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="340" y="192" width="64" height="84" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<path d="M340 202 Q372 210 404 202" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 213 Q372 221 404 213" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 224 Q372 232 404 224" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 235 Q372 243 404 235" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 246 Q372 254 404 246" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 257 Q372 265 404 257" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M340 268 Q372 276 404 268" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="343.8" y="276" width="56.3" height="34" rx="5" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="365,310 379,310 375,348 369,348" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="328,146 348,134 396,134 416,146 416,158 394,170 350,170 328,158" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="328,146 350,158 394,158 416,146" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="350,158 350,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="394,158 394,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M338 118 V142 A34 13 0 0 0 406 142 V118" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="372" cy="118" rx="34" ry="13" fill="#fbe3cd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="372,24 372,104" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="532" y="192" width="64" height="84" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<path d="M532 202 Q564 210 596 202" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 213 Q564 221 596 213" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 224 Q564 232 596 224" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 235 Q564 243 596 235" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 246 Q564 254 596 246" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 257 Q564 265 596 257" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M532 268 Q564 276 596 268" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="535.8" y="276" width="56.3" height="34" rx="5" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="557,310 571,310 567,348 561,348" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="520,146 540,134 588,134 608,146 608,158 586,170 542,170 520,158" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="520,146 542,158 586,158 608,146" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="542,158 542,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="586,158 586,170" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M530 118 V142 A34 13 0 0 0 598 142 V118" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="564" cy="118" rx="34" ry="13" fill="#fbe3cd" stroke="#1f2a30" stroke-width="2"/>
+<polyline points="564,24 564,104" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="189.7,44 362.3,44" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="372,44 359.1,38.9 359.1,49.1" fill="#1f2a30"/>
+<polygon points="180,44 192.9,49.1 192.9,38.9" fill="#1f2a30"/>
+<text x="276" y="30" font-size="23" fill="#d9600a" text-anchor="middle" font-weight="700">3d～4d</text>
+<polyline points="381.7,44 554.3,44" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="564,44 551.1,38.9 551.1,49.1" fill="#1f2a30"/>
+<polygon points="372,44 384.9,49.1 384.9,38.9" fill="#1f2a30"/>
+<text x="468" y="30" font-size="23" fill="#d9600a" text-anchor="middle" font-weight="700">3d～4d</text>
+<text x="772" y="67.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">금속</text>
+<polyline points="752,76 698.5,134.8" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="692,142 704.4,135.9 696.8,129" fill="#1f2a30"/></svg>

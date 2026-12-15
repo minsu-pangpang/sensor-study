@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="1100" height="340" fill="#fff"/><rect x="70" y="90" width="380" height="28" rx="0" fill="#bcd3e6" stroke="#1f2a30" stroke-width="2.2"/>
+<rect x="70" y="118" width="380" height="120" rx="0" fill="#fffbe6" stroke="#1f2a30" stroke-width="2.2"/>
+<rect x="70" y="238" width="380" height="28" rx="0" fill="#bcd3e6" stroke="#1f2a30" stroke-width="2.2"/>
+<polyline points="8,218 70,160 130,118 342,238 450,178 508,110" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="44,184.4 30,189.8 37.6,197.9" fill="#c62828"/>
+<polygon points="104.8,135.6 90.2,139.1 96.6,148.2" fill="#c62828"/>
+<polygon points="253,187.6 243.6,175.9 238.1,185.6" fill="#c62828"/>
+<polygon points="404.6,203.2 389.8,205.1 395.2,214.8" fill="#c62828"/>
+<polygon points="483.6,138.6 470.4,145.5 478.8,152.8" fill="#c62828"/>
+<text x="250" y="47.4" font-size="21" fill="#1565c0" text-anchor="middle" font-weight="700">클래드 (저굴절률, 빛 차단)</text>
+<polyline points="250,56 268,102" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="250" y="321.4" font-size="21" fill="#d9600a" text-anchor="middle" font-weight="700">코어 (고굴절률, 빛 통과)</text>
+<polyline points="240,298 252,214" fill="none" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<defs><linearGradient id="f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b8de0"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#2a55a8"/></linearGradient><linearGradient id="f2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86aace"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#4f7799"/></linearGradient><linearGradient id="f3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dca0a0"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#a86060"/></linearGradient><linearGradient id="f4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86c5bb"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#3f8f83"/></linearGradient><linearGradient id="f5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9ea2"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#55595c"/></linearGradient></defs>
+<g transform="rotate(-14 820 170)">
+<path d="M900 94 H1068 A25.840000000000003 76 0 0 1 1068 246 H900 Z" fill="url(#f5)" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="900" cy="170" rx="25.8" ry="76" fill="url(#f5)" stroke="#1f2a30" stroke-width="2"/>
+<path d="M820 128 H930 A14.280000000000001 42 0 0 1 930 212 H820 Z" fill="url(#f4)" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="820" cy="170" rx="14.3" ry="42" fill="url(#f4)" stroke="#1f2a30" stroke-width="2"/>
+<path d="M762 141 H842 A9.860000000000001 29 0 0 1 842 199 H762 Z" fill="url(#f3)" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="762" cy="170" rx="9.9" ry="29" fill="url(#f3)" stroke="#1f2a30" stroke-width="2"/>
+<path d="M662 151 H782 A6.460000000000001 19 0 0 1 782 189 H662 Z" fill="url(#f2)" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="662" cy="170" rx="6.5" ry="19" fill="url(#f2)" stroke="#1f2a30" stroke-width="2"/>
+<path d="M580 161 H680 A3.06 9 0 0 1 680 179 H580 Z" fill="url(#f1)" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="580" cy="170" rx="3.1" ry="9" fill="url(#f1)" stroke="#1f2a30" stroke-width="2"/>
+</g>
+<text x="596" y="307" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">코어</text>
+<polyline points="596,284 600.9,243.3" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="602,234 595.6,245.8 605.5,246.9" fill="#1f2a30"/>
+<text x="690" y="321" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">클래드</text>
+<polyline points="690,298 706.1,221.2" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="708,212 700.6,223.2 710.3,225.2" fill="#1f2a30"/>
+<text x="790" y="307" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">1차 코팅</text>
+<polyline points="790,284 788.3,219.4" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="788,210 783.4,222.6 793.3,222.3" fill="#1f2a30"/>
+<text x="884" y="293" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">완충층</text>
+<polyline points="884,270 850.8,214.1" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="846,206 848.1,219.2 856.6,214.2" fill="#1f2a30"/>
+<text x="1014" y="291" font-size="20" fill="#1f2a30" text-anchor="middle" font-weight="700">2차 코팅</text>
+<polyline points="1014,268 1002.1,215.1" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1000,206 997.9,219.2 1007.6,217" fill="#1f2a30"/></svg>

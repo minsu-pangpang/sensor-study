@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 620" width="780" height="620" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="780" height="620" fill="#fff"/><rect x="20" y="10" width="740" height="82" rx="4" fill="#fff" stroke="#0b5d63" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="390" y="58.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">현상 (phenomenon)</text>
+<rect x="20" y="128" width="270" height="84" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="155" y="163.9" font-size="21" fill="#1f2a30" text-anchor="middle">자극</text><text x="155" y="190.8" font-size="21" fill="#1f2a30" text-anchor="middle">(stimulus)</text>
+<rect x="490" y="128" width="270" height="84" rx="4" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5"/>
+<text x="625" y="163.9" font-size="21" fill="#1f2a30" text-anchor="middle">작용</text><text x="625" y="190.8" font-size="21" fill="#1f2a30" text-anchor="middle">(action)</text>
+<polyline points="155,92 155,117.8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="155,128 160.4,114.5 149.6,114.5" fill="#1f2a30"/>
+<polyline points="625,92 625,117.8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="625,128 630.4,114.5 619.6,114.5" fill="#1f2a30"/>
+<rect x="20" y="252" width="270" height="84" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="155" y="287.9" font-size="21" fill="#1f2a30" text-anchor="middle">수용기</text><text x="155" y="314.8" font-size="21" fill="#1f2a30" text-anchor="middle">(receptor)</text>
+<rect x="490" y="252" width="270" height="84" rx="4" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5"/>
+<text x="625" y="287.9" font-size="21" fill="#1f2a30" text-anchor="middle">감지기</text><text x="625" y="314.8" font-size="21" fill="#1f2a30" text-anchor="middle">(sensor/transducer)</text>
+<polyline points="155,212 155,241.8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="155,252 160.4,238.5 149.6,238.5" fill="#1f2a30"/>
+<polyline points="625,212 625,241.8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="625,252 630.4,238.5 619.6,238.5" fill="#1f2a30"/>
+<text x="390" y="302.1" font-size="23" fill="#0b5d63" text-anchor="middle" font-weight="700">변환</text>
+<polyline points="298,294 345,294" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<polyline points="435,294 482,294" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<rect x="20" y="376" width="270" height="84" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="155" y="411.9" font-size="21" fill="#1f2a30" text-anchor="middle">신경</text><text x="155" y="438.8" font-size="21" fill="#1f2a30" text-anchor="middle">(nerve)</text>
+<rect x="490" y="376" width="270" height="84" rx="4" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5"/>
+<text x="625" y="411.9" font-size="21" fill="#1f2a30" text-anchor="middle">신호 전송로</text><text x="625" y="438.8" font-size="21" fill="#1f2a30" text-anchor="middle">(transmission line)</text>
+<polyline points="155,336 155,365.9" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="155,376 160.4,362.5 149.6,362.5" fill="#1f2a30"/>
+<polyline points="625,336 625,365.9" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="625,376 630.4,362.5 619.6,362.5" fill="#1f2a30"/>
+<text x="390" y="426.1" font-size="23" fill="#0b5d63" text-anchor="middle" font-weight="700">전달</text>
+<polyline points="298,418 345,418" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<polyline points="435,418 482,418" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<rect x="20" y="500" width="270" height="84" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="155" y="535.9" font-size="21" fill="#1f2a30" text-anchor="middle">뇌</text><text x="155" y="562.8" font-size="21" fill="#1f2a30" text-anchor="middle">(brain)</text>
+<rect x="490" y="500" width="270" height="84" rx="4" fill="#fdf0e3" stroke="#d9600a" stroke-width="2.5"/>
+<text x="625" y="535.9" font-size="21" fill="#1f2a30" text-anchor="middle">정보처리장치</text><text x="625" y="562.8" font-size="21" fill="#1f2a30" text-anchor="middle">(processing unit)</text>
+<polyline points="155,460 155,489.9" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="155,500 160.4,486.5 149.6,486.5" fill="#1f2a30"/>
+<polyline points="625,460 625,489.9" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="625,500 630.4,486.5 619.6,486.5" fill="#1f2a30"/>
+<text x="390" y="550" font-size="23" fill="#0b5d63" text-anchor="middle" font-weight="700">정보화</text>
+<polyline points="298,542 345,542" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<polyline points="435,542 482,542" fill="none" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="155" y="612.6" font-size="19" fill="#69757b" text-anchor="middle">사람의 감각기관</text>
+<text x="625" y="612.6" font-size="19" fill="#69757b" text-anchor="middle">센서 시스템</text></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="560" height="320" fill="#fff"/><polyline points="184,48 120,48 120,102" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<path d="M120 102 a10 10 0 0 1 0 20" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="120,122 120,208" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="30" cy="112" r="6" fill="#1f2a30"/>
+<polyline points="30,112 184,112" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="120" cy="190" r="5" fill="#1f2a30"/>
+<polyline points="120,208 120,208 112,213.7 128,225 112,236.3 128,247.7 112,259 128,270.3 120,276 120,276" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="120,276 120,296" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="103,296 137,296" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="109,302 131,302" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="115,308 125,308" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="154" y="249.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">R1</text>
+<polyline points="120,190 252,190" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="252,190 252,190 257.8,198 269.5,182 281.2,198 292.8,182 304.5,198 316.2,182 322,190 322,190" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="322,190 414,190 414,80" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="287" y="225.7" font-size="22" fill="#1f2a30" text-anchor="middle" font-weight="700">R2</text>
+<circle cx="414" cy="80" r="5" fill="#1f2a30"/>
+<polygon points="184,20 184,140 314,80" fill="#dbe9fb" stroke="#3d6fb5" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="199" y="56.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">−</text>
+<text x="199" y="120.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">+</text>
+<polyline points="260,32 260,54" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="260,128 260,106" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<text x="284" y="40.6" font-size="19" fill="#1f2a30" text-anchor="middle">V+</text>
+<text x="284" y="134.7" font-size="19" fill="#1f2a30" text-anchor="middle">V-</text>
+<polyline points="314,80 530,80" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="530" cy="80" r="6" fill="#1f2a30"/></svg>

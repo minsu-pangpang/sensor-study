@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 450" width="780" height="450" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="780" height="450" fill="#fff"/><polygon points="600,8 648,8 600,66" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="134" y="8" width="466" height="58" rx="0" fill="#d5dadd"/>
+<polyline points="134,8 134,66 600,66 600,8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="196,148 322,148 262,218 134,218" fill="#eef1f2" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="322,160 534,160 474,230 262,230" fill="#fff" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="322,148 322,160 262,230 262,218" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="534,148 656,148 600,218 474,218" fill="#eef1f2" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M134 218 H262 V230 H474 V218 H600 V376 H482 L462 336 C488 266 440 246 368 246 C296 246 248 266 274 336 L254 376 H134 Z" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="335" y="248" width="66" height="80" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<path d="M335 258 Q368 266 401 258" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M335 269 Q368 277 401 269" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M335 280 Q368 288 401 280" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M335 291 Q368 299 401 291" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M335 302 Q368 310 401 302" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M335 313 Q368 321 401 313" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="339" y="328" width="58.1" height="34" rx="5" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="361,362 375,362 371,400 365,400" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="324,200 344,188 392,188 412,200 412,212 390,224 346,224 324,212" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="324,200 346,212 390,212 412,200" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="346,212 346,224" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="390,212 390,224" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M334 172 V196 A34 13 0 0 0 402 196 V172" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="368" cy="172" rx="34" ry="13" fill="#fbe3cd" stroke="#1f2a30" stroke-width="2"/>
+<text x="186" y="109" font-size="20" fill="#1f2a30" text-anchor="end">감지대상물체</text>
+<rect x="196" y="88" width="78" height="28" rx="0" fill="#dfe3f7" stroke="#3949ab" stroke-width="2"/>
+<polyline points="200,116 208,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="211,116 219,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="222,116 230,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="233,116 241,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="244,116 252,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="255,116 263,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="266,116 274,88" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="290,102 323.9,102" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="334,102 320.5,96.6 320.5,107.4" fill="#1f2a30"/>
+<polyline points="324,144 336,128" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="396,144 408,128" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="468,144 480,128" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="540,144 552,128" fill="none" stroke="#1f2a30" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="337.7,136 394.3,136" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="402,136 391.8,131.9 391.8,140.1" fill="#1f2a30"/>
+<polygon points="330,136 340.2,140.1 340.2,131.9" fill="#1f2a30"/>
+<polyline points="409.7,136 466.3,136" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="474,136 463.8,131.9 463.8,140.1" fill="#1f2a30"/>
+<polygon points="402,136 412.2,140.1 412.2,131.9" fill="#1f2a30"/>
+<polyline points="481.7,136 538.3,136" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="546,136 535.8,131.9 535.8,140.1" fill="#1f2a30"/>
+<polygon points="474,136 484.2,140.1 484.2,131.9" fill="#1f2a30"/>
+<text x="366" y="124.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">d</text>
+<text x="438" y="124.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">d</text>
+<text x="510" y="124.4" font-size="24" fill="#d9600a" text-anchor="middle" font-weight="700">d</text>
+<polyline points="600,66 722,66" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="600,218 722,218" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="700,75.7 700,208.3" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="700,218 705.1,205.1 694.9,205.1" fill="#1f2a30"/>
+<polygon points="700,66 694.9,78.9 705.1,78.9" fill="#1f2a30"/>
+<text x="714" y="150.4" font-size="24" fill="#d9600a" text-anchor="start" font-weight="700">3d</text></svg>

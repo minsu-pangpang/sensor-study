@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 530" width="440" height="530" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="440" height="530" fill="#fff"/><rect x="130" y="70" width="90" height="74" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="3"/>
+<rect x="220" y="70" width="90" height="74" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="3"/>
+<polyline points="154,144 154,80.9" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="154,70 148.2,84.5 159.8,84.5" fill="#1f2a30"/>
+<polyline points="196,144 196,126" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="186,126 206,126" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="244,144 244,126" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="234,126 254,126" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="244,70 280.5,132.6" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="286,142 283.7,126.6 273.7,132.4" fill="#1f2a30"/>
+<polyline points="286,144 286,156" fill="none" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<polygon points="277,156 295,156 286,170" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="60,107 104,107" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="104,94 104,120 130,107" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="38" y="118.2" font-size="32" fill="#0b5d63" text-anchor="middle" font-weight="700">Y</text>
+<text x="226" y="59.7" font-size="22" fill="#1f2a30" text-anchor="middle">2</text>
+<text x="228" y="171.7" font-size="22" fill="#1f2a30" text-anchor="middle">1</text>
+<text x="318" y="173.7" font-size="22" fill="#1f2a30" text-anchor="middle">3</text>
+<rect x="130" y="270" width="90" height="74" rx="0" fill="#eef1f2" stroke="#1f2a30" stroke-width="3"/>
+<rect x="220" y="270" width="90" height="74" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="3"/>
+<polyline points="154,344 154,280.9" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="154,270 148.2,284.5 159.8,284.5" fill="#1f2a30"/>
+<polyline points="196,344 196,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="186,326 206,326" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="244,344 244,326" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="234,326 254,326" fill="none" stroke="#1f2a30" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="244,270 280.5,332.6" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="286,342 283.7,326.6 273.7,332.4" fill="#1f2a30"/>
+<polyline points="286,344 286,356" fill="none" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<polygon points="277,356 295,356 286,370" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="60,307 104,307" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="104,294 104,320 130,307" fill="#fff" stroke="#1f2a30" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="38" y="318.2" font-size="32" fill="#0b5d63" text-anchor="middle" font-weight="700">X</text>
+<text x="226" y="259.7" font-size="22" fill="#1f2a30" text-anchor="middle">2</text>
+<text x="228" y="371.7" font-size="22" fill="#1f2a30" text-anchor="middle">1</text>
+<text x="318" y="373.7" font-size="22" fill="#1f2a30" text-anchor="middle">3</text>
+<polyline points="244,70 244,34" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<text x="274" y="45.9" font-size="34" fill="#d9600a" text-anchor="middle" font-weight="700">A</text>
+<polyline points="244,144 244,270" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="244,344 244,480" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="224,514 264,514 244,480" fill="#fff" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/></svg>

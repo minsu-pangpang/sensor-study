@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" width="840" height="230" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="840" height="230" fill="#fff"/><polygon points="8,94.7 70,94.7 70,78 108,116 70,154 70,137.3 8,137.3" fill="#fdf0e3" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<text x="50" y="123" font-size="20" fill="#1f2a30" text-anchor="middle">입력</text>
+<rect x="114" y="62" width="140" height="108" rx="4" fill="#e6f2f2" stroke="#0b5d63" stroke-width="2.5"/>
+<text x="184" y="109.9" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">센서</text><text x="184" y="136.8" font-size="21" fill="#1f2a30" text-anchor="middle" font-weight="700">(Sensor)</text>
+<polygon points="260,94.7 322,94.7 322,78 360,116 322,154 322,137.3 260,137.3" fill="#fdf0e3" stroke="#d9600a" stroke-width="2" stroke-linejoin="round"/>
+<text x="302" y="123" font-size="20" fill="#1f2a30" text-anchor="middle">출력</text>
+<circle cx="430" cy="116" r="8" fill="#c62828"/>
+<text x="428" y="154.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">T<tspan font-size="16.3" dy="5.3">H</tspan></text>
+<polyline points="430,116 476,70 680,70" fill="none" stroke="#c62828" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="430,116 476,162 680,162" fill="none" stroke="#1565c0" stroke-width="5" stroke-dasharray="14 7" stroke-linejoin="round"/>
+<text x="560" y="55.4" font-size="21" fill="#c62828" text-anchor="middle" font-weight="700">금속 1</text>
+<text x="560" y="193.3" font-size="21" fill="#1565c0" text-anchor="middle" font-weight="700">금속 2</text>
+<rect x="668" y="42" width="46" height="148" rx="0" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="691" cy="70" r="14" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="691" cy="162" r="14" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<text x="691" y="218.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">T<tspan font-size="16.3" dy="5.3">C</tspan></text>
+<polyline points="705,70 780,70 780,92" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="780,140 780,162 705,162" fill="none" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="780" cy="116" r="24" fill="#fff" stroke="#1f2a30" stroke-width="2.5"/>
+<text x="780" y="124.4" font-size="24" fill="#1f2a30" text-anchor="middle" font-weight="700">V</text>
+<text x="802" y="89.7" font-size="22" fill="#c62828" text-anchor="middle" font-weight="700">+</text>
+<text x="802" y="157.7" font-size="22" fill="#1565c0" text-anchor="middle" font-weight="700">−</text></svg>

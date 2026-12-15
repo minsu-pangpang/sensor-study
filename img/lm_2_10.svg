@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="760" height="430" fill="#fff"/><polygon points="590,8 636,8 590,66" fill="#a9b2b6" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<rect x="120" y="8" width="470" height="58" rx="0" fill="#d5dadd"/>
+<polyline points="120,8 120,66 590,66 590,8" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="175,130 647,130 590,202 120,202" fill="#eef1f2" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M120 202 H590 V360 H472 L452 320 C478 250 430 214 361 214 C292 214 244 250 270 320 L250 360 H120 Z" fill="#d5dadd" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="328" y="216" width="66" height="92" rx="0" fill="#d5dadd" stroke="#1f2a30" stroke-width="2"/>
+<path d="M328 226 Q361 234 394 226" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 237 Q361 245 394 237" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 248 Q361 256 394 248" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 259 Q361 267 394 259" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 270 Q361 278 394 270" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 281 Q361 289 394 281" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 292 Q361 300 394 292" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M328 303 Q361 311 394 303" fill="none" stroke="#69757b" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="332" y="308" width="58.1" height="34" rx="5" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<polygon points="354,342 368,342 364,380 358,380" fill="#69757b" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="361" cy="167" rx="36" ry="15" fill="#f4c9a0" stroke="#1f2a30" stroke-width="2.5"/>
+<text x="180" y="105" font-size="20" fill="#1f2a30" text-anchor="end">감지대상물체</text>
+<rect x="190" y="84" width="78" height="28" rx="0" fill="#dfe3f7" stroke="#3949ab" stroke-width="2"/>
+<polyline points="194,112 202,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="205,112 213,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="216,112 224,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="227,112 235,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="238,112 246,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="249,112 257,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="260,112 268,84" fill="none" stroke="#3949ab" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="284,98 317.9,98" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="328,98 314.5,92.6 314.5,103.4" fill="#1f2a30"/>
+<polyline points="590,66 712,66" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="590,202 712,202" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="690,75.7 690,192.3" fill="none" stroke="#1f2a30" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="690,202 695.1,189.1 684.9,189.1" fill="#1f2a30"/>
+<polygon points="690,66 684.9,78.9 695.1,78.9" fill="#1f2a30"/>
+<text x="704" y="142.4" font-size="24" fill="#d9600a" text-anchor="start" font-weight="700">3d</text>
+<polyline points="325,186 325,196" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="397,186 397,196" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="331.3,192 390.7,192" fill="none" stroke="#1f2a30" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="397,192 388.6,188.7 388.6,195.3" fill="#1f2a30"/>
+<polygon points="325,192 333.4,195.3 333.4,188.7" fill="#1f2a30"/>
+<text x="412" y="189.7" font-size="22" fill="#d9600a" text-anchor="middle" font-weight="700">d</text></svg>

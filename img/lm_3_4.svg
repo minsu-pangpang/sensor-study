@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="640" height="310" fill="#fff"/><polyline points="110,50 190,50 262,14" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="270,50 480,50 480,250 110,250" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="350,50 350,250" fill="none" stroke="#1f2a30" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="332,168 368,168 350,137.4" fill="#1f2a30" stroke="#1f2a30" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="332,135.6 368,135.6" fill="none" stroke="#1f2a30" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="350" cy="50" r="7" fill="#1f2a30"/>
+<circle cx="350" cy="250" r="7" fill="#1f2a30"/>
+<circle cx="110" cy="50" r="9" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="110" cy="250" r="9" fill="#fff" stroke="#1f2a30" stroke-width="2"/>
+<circle cx="190" cy="50" r="5" fill="#1f2a30"/>
+<rect x="469" y="120" width="22" height="60" rx="0" fill="#1f2a30" stroke="#1f2a30" stroke-width="2"/>
+<text x="514" y="159.1" font-size="26" fill="#1f2a30" text-anchor="start" font-weight="700">L Coil</text>
+<text x="58" y="58.8" font-size="25" fill="#c62828" text-anchor="middle" font-weight="700">+24V</text>
+<text x="70" y="258.8" font-size="25" fill="#1565c0" text-anchor="middle" font-weight="700">0V</text>
+<text x="268" y="157.3" font-size="21" fill="#69757b" text-anchor="middle">다이오드</text></svg>
